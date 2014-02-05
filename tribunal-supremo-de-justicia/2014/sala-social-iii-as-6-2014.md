@@ -1,0 +1,80 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-02-05
+number: "Auto Supremo 6/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/social/social-III/2014/as201431006L.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Social III"
+expediente: "S. 266/2011"
+distrito: "Oruro"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Social III, Auto Supremo 6/2014
+
+AUTO SUPREMO Nº 006/2014
+
+Sucre, 05 de febrero de 2014
+
+EXPEDIENTE: S. 266/2011
+
+DISTRITO: Oruro
+
+VISTOS: El recurso de nulidad y casación de fojas 294 a 296, interpuesto por Guillermo F. Ureña Ayala, en representación legal de Alcira Eusebia Cámara Veizaga, en virtud del Testimonio de Poder Nº 233/2006, otorgado por ante la Notaría de Fe Pública Nº 7 correspondiente al Distrito Judicial de Oruro, a cargo de Silvana Paz de Cueto (fojas 226 y vuelta), del Auto de Vista Nº 49/2011 de 18 de abril de 2011 (fojas 287 a 291), pronunciado por la Sala Social y Administrativa de la Corte Superior del Distrito Judicial de Oruro, dentro del proceso social por pago de beneficios sociales y otros derechos, seguido por la recurrente contra la Empresa Terminal de Buses Sebastián Pagador, el memorial de contestación de fojas 299 a 300, el memorial de priorización de sorteo de fojas 314, el Acuerdo de Sala Plena Nº 502/2013 de fojas 327 y vuelta, los antecedentes del proceso y,
+
+CONSIDERANDO I: Que, tramitado el proceso laboral, la Jueza de Partido Segundo de Trabajo y Seguridad Social de la ciudad de Oruro, emitió la Sentencia Nº 56/2005 de 2 de agosto de 2005 (fojas 185 a 187), declarando IMPROBADA la demanda de reliquidación de beneficios sociales y otros de fojas 11 y vuelta, PROBADA la excepción de pago e IMPROBADA la excepción de prescripción, con costas.
+
+Apelada la Sentencia referida, se pronunció el Auto de Vista Nº 278/2005 de 8 de diciembre de 2005 (fojas 214 y vuelta), el que en aplicación del artículo 202 del Código Procesal del Trabajo, del artículo 15 de la Ley de Organización Judicial y del artículo 90 del Código de Procedimiento Civil, ANULÓ la Sentencia hasta fojas 185 inclusive, es decir, hasta que la A quo pronuncie nueva Sentencia, resolviendo cada una de las excepciones planteadas.
+
+En cumplimiento del Auto de Vista señalado, la Jueza de la causa pronunció la Sentencia Nº 29/2006 de 29 de marzo de 2006 (fojas 222 a 224), por la que declaró IMPROBADA la demanda de fojas 11 y vuelta, PROBADA la excepción de pago e IMPROBADA la excepción de prescripción y falta de acción, derecho y causa, con costas.
+
+En recurso de apelación, se pronunció el Auto de Vista Nº 262/2006 de 25 de octubre de 2006 (fojas 243 a 244), por el que la Sala Social y Administrativa de la Corte Superior de Oruro, ANULÓ obrados hasta fojas 222 inclusive, es decir, hasta que la Jueza A quo pronuncie nueva Sentencia, refiriéndose a cada uno de los puntos demandados en uno u otro sentido.
+
+En virtud de lo señalado precedentemente, la Jueza de primera instancia pronunció nueva Sentencia, con el Nº 53/2006, de 6 de diciembre de 2006 (fojas 248 a 250), declarando IMPROBADA la demanda de fojas 11 y vuelta, PROBADAS las excepciones de pago, falta de acción, derecho y causa e IMPROBADA la excepción de prescripción, sin costas.
+
+Apelada nuevamente la Sentencia, la Sala Social y Administrativa de la Corte Superior de Oruro pronunció el Auto de Vista Nº 247/2007 de 13 de septiembre de 2007 (263 a 264), por el que CONFIRMÓ la Sentencia, determinando que se deberá cancelar a favor de la actora, la suma de Bs. 673,- por concepto de devolución de aguinaldo sobre un promedio mensual de Bs. 1.288,83. Sin costas.
+
+Deducido recurso de casación del Auto de Vista indicado en el párrafo anterior, la Sala Social y Administrativa Segunda de la Corte Suprema de Justicia, pronunció el Auto Supremo Nº 13 de 27 de enero de 2011 (fojas 278 a 279 y vuelta), por el que ANULÓ obrados hasta fojas 263 inclusive, debido a la incongruencia contenida en la parte dispositiva del Auto de Vista recurrido, debiendo el Tribunal de Alzada pronunciar uno nuevo, tomando en cuenta los razonamientos expresados en el referido Auto Supremo.
+
+En cumplimiento del Auto Supremo Nº 13, emitido por la Sala Social y Administrativa Segunda de la Corte Suprema de Justicia, la Sala Social y Administrativa de la Corte Superior de Oruro pronunció nuevo Auto de Vista registrado con el Nº 49/2011, de 18 de abril de 2011 (fojas 287 a 291), por el que CONFIRMÓ la Sentencia Nº 53/2006, cursante de fojas 248 a 250, con costas.
+
+Que, del referido Auto de Vista, Guillermo F. Ureña Ayala, en representación de Alcira Eusebia Cámara Veizaga, interpuso recurso de nulidad y casación (fojas 294 a 296), en el que señala los siguientes argumentos:
+
+Acusa la violación del artículo 11 del Decreto Supremo Nº 015 de 19 de abril de 1949, en relación con la falta de pago de horas extra, trabajo nocturno y trabajo en días domingo y feriados, habiéndose considerado en la emisión del Auto de Vista impugnado, la literal de fojas 2 y que la empresa demandada presentó solamente 14 de 72 planillas en total. Reitera que la violación consiste en que no se efectuó la reliquidación de los beneficios sociales demandados, tomando en cuenta las horas extra, trabajo nocturno y trabajo en días domingo y feriados.
+
+Acusa asimismo la violación del artículo 55 de la Ley General del Trabajo y del artículo 23 del Decreto Supremo Nº 3691 de 3 de abril de 1954, en virtud a que la demandada no canceló a la actora lo demandado por concepto de horas extra, los feriados y los recargos nocturnos.
+
+Por otra parte, refiere que se produjo la infracción del artículo 202 del Código Procesal del Trabajo, ya que en su concepto no se analizó la prueba literal y menos la testifical para realizar el cálculo de los beneficios sociales en conformidad con lo que dispone el artículo 55 de la Ley General del Trabajo, reiterando que no se tomaron en cuenta las 72 planillas por los siete años y dos meses de trabajo.
+
+Concluye el memorial, en el que se solicita a este Supremo Tribunal, “…se dicte AUTO SUPREMO, CASANDO Y/O ANULANDO EL AUTO DE VISTA DE FS. 287 A 291…” y deliberando en el fondo, se declare probada la demanda, disponiendo la reliquidación de beneficios sociales y el pago de los días de trabajo en feriados, domingos, recargo nocturno y horas extra, con costas en ambas instancias.
+
+CONSIDERANDO II: Que, así expuestos los fundamentos del recurso de casación, para su resolución es menester realizar las siguientes consideraciones:
+
+El primer párrafo del artículo 11 del Decreto Supremo Nº 1592 de 19 de abril de 1949, dispone: “El sueldo o salario indemnizable comprenderá el conjunto de dinero que perciba el trabajador incluyendo las comisiones y participaciones, así como los pagos por horas extraordinarias, trabajo nocturno y trabajo en días feriados, siempre que unos y otros revistan carácter de regularidad dada la naturaleza del trabajo que se trate.”
+
+En la especie, corre a fojas 163 de obrados, el finiquito de 22 de octubre de 2003, en el que consta que con la intervención del Director Departamental del Trabajo de Oruro, el empleador pagó a favor de la ex trabajadora, la suma de Bs. 15.536,52 por concepto de beneficios sociales calculados sobre la base del promedio indemnizable de Bs. 1.288,83 verificándose que dicho pago se produjo el 22 de octubre de 2003, de acuerdo con los comprobantes de contabilidad que cursan a fojas 164 y 165.
+
+El promedio indemnizable referido en el párrafo precedente fue obtenido de la remuneración pagada a la actora en los meses de julio, agosto y septiembre de 2003, incluyendo el monto pagado por el salario básico de Bs. 816,- más horas extraordinarias, trabajo en días domingo y feriados, cuando correspondió, tal como se demuestra en las planillas insertas de fojas 99 a 132, presentadas por la propia demandante, adjuntas al memorial de fojas 133; es decir, que el cálculo y pago de los beneficios sociales debidos por la demandada a la demandante, fueron determinados en cumplimiento del artículo 19 de la Ley General del Trabajo, que precisamente fue aclarado en su alcance por el artículo 11 del Decreto Supremo Nº 1592 de 19 de abril de 1949, por lo que no se verifica que fuera evidente la vulneración acusada.
+
+Debe quedar claro que lo que demandó la actora, fue la reliquidación de beneficios sociales y textualmente señala en el memorial del recurso de casación en análisis, “…no estoy pidiendo una nueva indemnización, sino una NUEVA LIQUIDACIÓN DE BENEFICIOS SOCIALES QUE INCLUYA EL PAGO DE TODOS ESTOS RUBROS DURANTE LOS SIETE AÑOS Y DOS MESES…”; no obstante, como ya fuera expresado, la norma establece que el pago de beneficios sociales, que incluye indemnización y desahucio, este último cuando la relación laboral hubiera sido interrumpida por razones ajenas a la voluntad de la trabajadora, se pagará por todo el tiempo que duró la relación laboral (7 años y 10 meses), efectuándose el cálculo sobre el promedio de los últimos tres meses trabajados, por lo que la pretensión de la demandante de efectuar una nueva liquidación, en las condiciones que señala, carece de sustento legal.
+
+En relación con la literal de fojas 2, la misma es absolutamente clara respecto de la composición de la remuneración de la ex trabajadora y en la que se muestra que en el mes de septiembre de 2003, último mes trabajado, se le pagó un sueldo básico de Bs. 816, se le pagó la suma de Bs. 142,80 por 21 horas extra, así como se le reconoció la suma de Bs. 217,60 por 32 horas trabajadas en domingo. En este sentido, como correctamente determinó el Tribunal Ad quem al pronunciar el Auto de Vista impugnado, la remuneración por hora de trabajo en el presente caso, fue de Bs. 3,40. En el mes de septiembre la demandante trabajó 21 horas extra; es decir, que por ese tiempo, en horario normal, correspondía pagarle Bs. 71,40, sin embargo, se le pagó la suma de Bs. 142,80 que es exactamente el doble, o dicho en otras palabras, incluye el recargo del 100%.
+
+En el caso del trabajo en domingo, debe tenerse presente que en el sueldo de Bs. 816,- se encuentra incluido ese día; es decir, que el sueldo se paga por 30 días tal como también se encuentra indicado en la papeleta de pago de fojas 2; si la trabajadora desempeñó sus tareas en domingo, correspondía al empleador pagar triple. Si en el caso presente se pagó por 32 horas, quiere decir que en el mes de septiembre trabajó los 4 domingos de ese mes; en condiciones de trabajo normal, a la demandante le correspondía un sueldo diario de Bs. 27,20 y como el domingo se paga triple, el empleador debía pagarle adicionalmente Bs. 54,40 por cada domingo trabajado, lo que por 4 domingos en el mes, hace la suma de Bs. 217,60 lo que significa que por cada domingo trabajado, cobró el triple del sueldo normal; uno que ya está incluido en el sueldo del mes, más el recargo de dos partes del sueldo correspondiente a ese día, sumando los tres que determina la ley.
+
+En cuanto a la infracción acusada del artículo 55 de la Ley General del Trabajo y del artículo 23 del Decreto Supremo Nº 3691 de 3 de abril de 1954, en virtud a que la demandada no canceló a la actora lo demandado por concepto de horas extra, los feriados y los recargos nocturnos, se aplican los fundamentos ya expresados precedentemente en la presente resolución, pues como se manifestó, la norma dispone que los beneficios sociales deben ser calculados y cancelados sobre la base del promedio salarial de los últimos tres meses trabajados y en el caso de autos, dicho cálculo fue realizado correctamente.
+
+Respecto de la supuesta vulneración del artículo 202 del Código Procesal del Trabajo, en cuanto según afirma la recurrente no se analizó la prueba literal y menos la testifical para realizar el cálculo de los beneficios sociales en conformidad con lo que dispone el artículo 55 de la Ley General del Trabajo, reiterando que no se tomaron en cuenta las 72 planillas por los siete años y diez meses de trabajo, tampoco resulta evidente, ya que cuidadosamente revisado el expediente, se establece que la Sentencia de fojas 248 a 250, cumple con los requisitos señalados por el artículo 202 del Código Procesal del Trabajo, como también cumple con dicha previsión, el Auto de Vista de fojas 287 a 291, impugnado a través del recurso en análisis, reiterando una vez más, que el cálculo para el pago de los beneficios sociales que correspondan a la trabajadora, no se realiza en función de toda la tradición o historia laboral, sino únicamente sobre los últimos tres meses de trabajo, tal como dispone el artículo 19 de la Ley General del Trabajo, aclarado en sus alcances por el artículo 11 del Decreto Supremo Nº 1592 de 19 de abril de 1949.
+
+Corresponde asimismo precisar que la abundante y constante jurisprudencia desarrollada por la Corte Suprema de Justicia, aprehendida por este Supremo Tribunal y expresada en diversas resoluciones, ha establecido que en observancia del artículo 1286 del Código Civil, la apreciación y valoración de la prueba es facultad privativa de los jueces de instancia e incensurable en casación; y que excepcionalmente podrá producirse una revisión o revaloración de la misma, en la medida en que en el recurso se acuse y se pruebe la existencia de error de hecho o de derecho, de acuerdo con la regla que fija el inciso 3) del artículo 253 del Código de Procedimiento Civil, que textualmente señala: “Cuando en la apreciación de las pruebas se hubiere incurrido en error de derecho o error de hecho. Este último deberá evidenciarse por documentos o actos auténticos que demostraren la equivocación manifiesta del juzgador.” (Las negrillas son añadidas). Nótese que la disposición citada expresa que deberán cumplirse dos condiciones; es decir, que deberá demostrarse el error por documentos o actos auténticos, que a su vez demuestren la equivocación manifiesta del juzgador, lo que en la especie no sucedió.
+
+En cuanto al petitorio, cabe aclarar a la recurrente que de acuerdo con el artículo 250 del Código de Procedimiento Civil, en relación con los artículo 253, 254 y 258 del mismo cuerpo legal, procede el recurso de casación en el fondo, en la forma o ambos al mismo tiempo; sin embargo, el recurso de casación en la forma o de nulidad propiamente dicho y el recurso de casación en el fondo o de casación propiamente dicho, tienen causas y persiguen efectos distintos, por lo que solicitar la casación y/o nulidad de la resolución impugnada, no es procesalmente correcto.
+
+Pero adicionalmente, la “y” es una conjunción copulativa que hace relación a adición o secuencia de elementos análogos; al contrario, la “o” es una conjunción disyuntiva, que denota exclusión o contraposición entre dos o más personas, ideas o cosas, es decir, que mientras una de ellas hace referencia a adición, la otra denota exclusión, por lo que gramaticalmente tampoco es correcto.
+
+Que, en el marco legal descrito, el Tribunal de Alzada no incurrió en transgresión, violación o errónea aplicación de normas, ni en la interpretación errónea y aplicación indebida de la ley al confirmar la Sentencia de primera instancia como se acusó en el recurso de fojas 294 a 296, correspondiendo, en consecuencia, aplicar el artículo 273 del Código de Procedimiento Civil, con la facultad remisiva del artículo 252 del Código Procesal del Trabajo.
+
+POR TANTO: La Sala Social y Administrativa Liquidadora Primera del Supremo Tribunal de Justicia, con la facultad prevista en la Disposición Transitoria Octava y el numeral 1 del parágrafo I del artículo 42, ambos de la Ley del Órgano Judicial, así como del artículo 8 de la Ley Nº 212 de 23 de diciembre de 2011 y la Resolución Presidencial emitida por el Presidente del Tribunal Supremo de Justicia, Nº 002/2013-PDCIA-T.S.J./M.S.L. de 19 de julio de 2013, declara INFUNDADO el recurso deducido a fojas 294 a 296, con costas.
+
+MAGISTRADA RELATORA: Dra. Carmen Nuñez Villegas
+
+REGÍSTRESE, NOTIFÍQUESE Y DEVUÉLVASE.
