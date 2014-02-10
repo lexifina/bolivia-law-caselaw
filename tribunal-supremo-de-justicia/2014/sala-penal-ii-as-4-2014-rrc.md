@@ -1,0 +1,118 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-02-10
+number: "Auto Supremo 4/2014-RRC"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/penal/penal-II/2014/as201412004.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Penal II"
+expediente: "La Paz 53/2013"
+relator: "Dra. Maritza Suntura Juaniquina"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Penal II, Auto Supremo 4/2014-RRC
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+SALA PENAL SEGUNDA
+
+AUTO SUPREMO Nº 004/2014-RRC
+
+Sucre, 10 de febrero de 2014
+
+Expediente : La Paz 53/2013
+
+Parte acusadora : Ministerio Público y otro
+
+Parte imputada : Roberto Rodolfo Valverde Olmos
+
+Delito : Estafa
+
+Magistrada Relatora : Dra. Maritza Suntura Juaniquina
+
+RESULTANDO
+
+Por memorial presentado el 29 de agosto de 2013, que cursa de fs. 598 a 603, Roberto Rodolfo Valverde Olmos interpone recurso de casación impugnando el Auto de Vista 43/2013 de 30 de abril, de fs. 580 a 583, pronunciado por la Sala Penal Segunda del Tribunal Departamental de Justicia de La Paz, dentro del proceso penal seguido por el Ministerio Público y el acusador particular Industrias de Aceite “FINO” S.A., representado por Milton Mantilla Gemio, contra el recurrente, por el delito de Estafa con Agravación en Caso de Víctimas Múltiples, previsto y sancionado por el art. 335 en relación al art. 346 Bis. del Código Penal (CP).
+
+I. DEL RECURSO DE CASACIÓN
+
+I.1. Antecedentes
+
+En mérito a las acusaciones pública (fs. 7 a 11) y particular (fs. 54 a 58 vta.), y desarrollada la audiencia de juicio oral, por Sentencia 17/2012 de 18 de septiembre (fs. 508 a 517), el Tribunal Segundo de Sentencia del Tribunal Departamental de Justicia de La Paz, declaró al recurrente autor del delito de Estafa, con Agravación en Caso de Víctimas Múltiples, imponiéndole al pena de nueve años de reclusión y multa de trescientos días a razón de Bs. 3.- (tres bolivianos) por día; además, de la reparación de daños a las víctimas y costas en favor del Estado a calificarse en ejecución de sentencia.
+
+Contra la citada Sentencia, el imputado interpuso recurso de apelación restringida (fs. 541 a 546 vta.), que fue resuelto por Auto de Vista 43/2013 de 30 de abril (fs. 580 a 583), que declaró improcedente el referido recurso y confirmó la Sentencia apelada, motivando la interposición del recurso de casación.
+
+I.1.1. Motivo del recurso
+
+Del memorial de recurso de casación (fs. 598 a 603) y del Auto Supremo 317/2013-RA de 5 de diciembre (fs. 619 a 621 vta.), dictado en el presente proceso, se extrae el motivo a ser analizado en la presente Resolución, sobre el cual, este Tribunal circunscribirá su análisis conforme al mandato establecido en los arts. 398 del Código de Procedimiento Penal (CPP) y 17 de la Ley del Órgano Judicial (LOJ).
+
+En el motivo sujeto a análisis de fondo, el recurrente denuncia que el Auto de Vista impugnado es contradictorio al Auto Supremo 152/2012 de 20 de junio, que señala que las excepciones son de previo y especial pronunciamiento al condicionar la emisión de una decisión sobre el fondo del asunto en el proceso, y que si existe una apelación incidental, esta debe ser resuelta con carácter previo a la resolución de fondo; pues en el caso presente, el Auto de Vista recurrido, previamente debió resolver la apelación incidental y si ameritaba recién la apelación restringida, extremo que no se cumplió; enfatizando que opuso excepción de falta de acción que fue declarada improbada, motivo por el cual interpuso recurso de apelación incidental.
+
+I.1.2. Petitorio
+
+El recurrente solicita, que precisada la contradicción, se revoque y deje sin efecto el Auto de Vista impugnado y se devuelvan antecedentes para que se dicte nueva Resolución.
+
+I.2. Admisión del recurso
+
+Mediante Auto Supremo 317/2013-RA de 5 de diciembre, cursante de fs. 619 a 621 vta., este Tribunal admitió el recurso formulado por el imputado para su análisis de fondo, únicamente respecto al tercer motivo.
+
+II. ACTUACIONES PROCESALES VINCULADAS AL RECURSO
+
+De la atenta revisión de los antecedentes venidos en casación, se establece lo siguiente:
+
+II.1. De la Resolución de excepciones e incidentes y su apelación incidental.
+
+Durante el desarrollo de la audiencia del juicio oral, la defensa del imputado opuso la excepción de falta de acción y dos incidentes de actividad procesal defectuosa, siendo declarados improbados por Resolución 255/2012 de 24 de julio (fs. 432 a 435), con base a los siguientes fundamentos: i) En relación a la excepción de falta de acción, podría proceder por promoverse la acción por quien no es su titular o por quien no representa al que lo sería, siendo que en este caso no se presenta esas circunstancias, pues Industrias de Aceite FINO S.A., al ser la víctima del hecho antijurídico, ha ejercido su derecho al acudir al órgano de persecución penal, teniendo su apoderado, Jaime Bascón Kunstmann, la representación legal para formular querella en base al Testimonio 187/2004; asimismo, Luis Federico Alarcón Rodríguez, conforme el Testimonio 83/2010 de 26 de enero, asume la representación legal de la empresa y si bien el poder es general, en el mismo se establece claramente la facultad de iniciar, proseguir y concluir procesos penales, habiendo sido aceptada esta personería por el Tribunal Cuarto de Sentencia, sin que el hecho de no existir revocatoria del anterior poder, pueda invalidar el último apersonamiento, asumiéndose una revocatoria tácita. Y respecto al Ministerio Público, siendo su obligación y facultad la persecución penal, es inviable cualquier objeción a su titularidad; ii) Respecto al incidente de falta de control jurisdiccional, de los antecedentes se tiene que la Imputación Formal ha sido de conocimiento
+
+del imputado, habiendo asumido defensa por el delito de Estafa con agravación, siendo que el señalar que no hubo control jurisdiccional sobre la agravación, no tiene asidero fáctico ni legal, no existiendo ningún defecto procesal, más aún cuando la calificación en la etapa investigativa es provisional; además, que en el sistema acusatorio se imputan hechos, no advirtiéndose violación al principio de congruencia ni al derecho a la defensa; y, iii) Finalmente, en relación al incidente de errónea notificación, fundado en que la comunicación procesal a una de las víctimas se habría realizado en un domicilio distinto al señalado en la acusación, el imputado no tiene legitimación activa para reclamar este extremo, además la víctima tiene la facultad de intervenir en el proceso aún no se hubiera constituido en querellante conforme el art. 11 del CPP.
+
+II.2. De la Sentencia.
+
+Una vez concluido el debate del juicio oral, el Tribunal Segundo de Sentencia del Tribunal Departamental de Justicia de La Paz, dicta Sentencia condenatoria contra el recurrente, en base a los siguientes argumentos: i) Que es un hecho probado que el imputado desempeñó funciones de vendedor comisionista de productos de la empresa Industrias de Aceite “FINO” S.A. con las obligaciones previstas en el contrato suscrito; ii) El imputado tenía una cartera de cien clientes, a quienes acomodaba mercadería, efectuando cobros, montos que debían depositarse dentro de las veinticuatro horas a la cuenta de la empresa ahora querellante, siendo así que el imputado, logra convencer a muchos clientes a que efectúen pagos anticipados con la finalidad de asegurar la mercadería por las constantes subidas de precio, ofreciendo también bonificaciones, logrando cobrar pagos anticipados sin que se haya entregado la mercadería comprometida con una serie de excusas, repitiendo esa conducta con diferentes clientes, estableciéndose posteriormente que el imputado efectuó sustracción de dineros de la empresa; iii) Que mediante Memorándum de 30 de enero de 2009, la empresa instruye al imputado aclare las observaciones en el plazo de 24 horas, prescindiendo de sus servicios; a cuya conminatoria el imputado presenta informe, señalando que evidentemente los montos de dinero fueron cobrados por adelantado, pidiendo disculpas por los perjuicios, aduciendo que esos dineros los utilizó en gastos de operación de su madre. Suscribiéndose finalmente un documento de reconocimiento de deuda por la suma de Bs. 700.423,02.- compromiso de pago que no fue cumplido; y, iv) Con esos antecedentes de hecho probados, el Tribunal de Sentencia concluye que la conducta del imputado se adecuó al tipo penal de Estafa previsto por el art. 335 del CP, con la agravación señalada por el art. 346 Bis. del mismo compilado sustantivo.
+
+II.3. De la apelación restringida.
+
+Por memorial que cursa de fs. 541 a 546 vta., el imputado interpone recurso de apelación restringida contra la Sentencia pronunciada, argumentando que: a) Existe errónea aplicación de la ley sustantiva en la Sentencia, por cuanto hizo reserva de apelación de recurrir contra la Resolución 255/2012 de 24 de julio, que declaró improbada la excepción de falta de acción y los incidentes de nulidad por defecto absoluto que interpuso, siendo que en relación a la excepción de falta de acción, la planteó porque la misma no fue legalmente promovida, por cuanto la acusación particular fue presentada por Jaime Bascón; sin embargo, éste dejó de trabajar en diciembre de 2009, habiéndose entregado poder a Federico Alarcón, sin que se haya revocado el poder anterior. Además, que se confirió un poder amplio y general y no específico, presentando posteriormente otros poderes pretendiendo subsanar el defecto, sin que en ninguno de ellos se haya revocado el mandato anterior, con lo que se vulneró los principios de debido proceso e igualdad procesal, pues pese a estar demostrada la legitimación activa del querellante, la pretensión fue rechazada por el Tribunal de Sentencia; b) En referencia al incidente de actividad procesal defectuosa, refiere que el Fiscal expresó en su acusación que existirían otras víctimas, entre ellas Julio Triguero Ichuta, señalando su domicilio en la calle Sagárnaga 189; empero, la notificación a su persona se realizó en el domicilio de Aceite FINO, violando el derecho de la víctima, infiriéndose con ello que nunca se le notificó, ni siquiera para sustentar que existiría otras víctimas, y cuando se hizo notar este extremo al Tribunal, en lugar de proceder a su saneamiento, asumió que su persona no tenía poder de Triguero Ichuta y que no podía reclamar por él; sin tomar en cuenta que su pretensión era demostrar que no existen otras víctimas, pues no se ha notificado a la persona que figura como tal en la acusación del Ministerio Público; c) Por otro lado reclama, que se valoró erróneamente la prueba y no de manera integral como establece la línea jurisprudencial, realizándose una interpretación sesgada de las pruebas, haciendo hincapié solo a las referencias del querellante, sin tomarse en cuenta su atestación como medio de defensa, violándose su derecho la defensa; d) Así también denuncia el defecto de Sentencia previsto por el art. 370 inc. 5) del CPP, arguyendo indebida fundamentación en le Sentencia condenatoria; y, e) Finalmente reitera la concurrencia del defecto previsto por el inc. 6) de la antedicha norma procesal, respecto a que existió defectuosa valoración de la prueba.
+
+Argumentos por los que, citando los arts. 407 al 415 del CPP, solicita se promueva otro juicio por otro Tribunal o en su caso se dicte nueva resolución considerando todas las pruebas y principalmente las atenuantes que la ley otorga conforme las reglas de la sana crítica.
+
+II.4. Del Auto de Vista impugnado.
+
+Radicada la causa ante la Sala Penal Segunda del Tribunal Departamental de Justicia de La Paz, se resuelve el fondo del recurso de apelación restringida, mediante Auto de Vista 43/2013 de 30 de abril, con los siguientes fundamentos jurídicos en relación a la problemática que es motivo del análisis de fondo:
+
+En cuanto a la excepción de falta de acción, amparaba en que el representante legal de Aceite “FINO” fue Jaime Bascón, quien dejó de trabajar en diciembre de 2009, sin que se haya revocado ni anulado su poder y que con ello se habría atentado los principios de debido proceso e igualdad; no se señala cómo se afectaría esos principios, más aún si el art. 11 del CPP, garantiza que la víctima puede ser representada por sí sola,
+
+siendo su participación amplia. Se debe tener presente también el principio de prevalencia de las normas sustanciales como cambio del paradigma anterior en el que se consideraba al procedimiento como un fin en sí mismo, al de ahora donde las garantías del derecho procesal se vinculan imprescindiblemente a la efectividad del derecho sustancial conforme señala el art. 180 de la Constitución Política del Estado (CPE), siendo que en el caso de autos no existe afectación a ningún derecho del recurrente con relación a la víctima.
+
+Respecto al incidente de actividad procesal defectuosa, se debe considerar la mención del Ministerio Público sobre otras víctimas, este extremo acredita sólo la agravante, debiendo la Fiscalía de oficio realizar la respectiva persecución penal por esos hechos conforme establece el art. 16 del CPP, ello sumado al hecho de que se dio la posibilidad al recurrente de defenderse respecto esos hechos lo que desvirtúa el reclamo; además, que tampoco no se señaló la afectación sufrida con la mención de las otras víctimas, requisito indispensable para considerar una posible nulidad.
+
+Con esos argumentos, entre otros relativos a la apelación restringida, la Sala Penal Segunda del Tribunal Departamental de Justicia de La Paz, declaró improcedente el recurso planteado, confirmando la Sentencia apelada.
+
+III. VERIFICACIÓN DE LA EXISTENCIA DE CONTRADICCIÓN DEL PRECEDENTE INVOCADO CON LA RESOLUCIÓN IMPUGNADA
+
+Este Tribunal admitió el presente recurso, abriendo su competencia conforme el Auto Supremo 317/2013-RA de 5 de diciembre, a fin de verificar la existencia de contradicción del Auto de Vista impugnado con el Auto Supremo 152/2012 de 20 de junio, que conforme señala el recurrente, establece que las excepciones son de previo y especial pronunciamiento a la emisión de una decisión de fondo del asunto, y que si existiere una apelación incidental debe ser resuelta con carácter previo a la resolución de fondo; siendo que en el caso analizado el Tribunal de alzada, en el planteamiento del recurrente previamente debió resolver la apelación incidental y si ameritaba recién la apelación restringida. Correspondiendo resolver la problemática planteada mediante la labor de contraste entre el precedente citado con el Auto de Vista recurrido.
+
+Sobre la temática planteada, el Auto Supremo referido, a tiempo de resolver un recurso de casación dentro de un proceso penal por los delitos de Estafa, Falsedad Material, Falsedad Ideológica y Uso de Instrumento Falsificado, evidenció que el Tribunal de alzada, al momento de responder los agravios de la apelación restringida, omitió pronunciarse respecto a los argumentos de la apelación incidental que también había planteado la entonces recurrente, estableciendo la siguiente doctrina legal aplicable: “Conforme al precepto contenido en el art. 308 del Código de Procedimiento Penal las excepciones son de previo y especial pronunciamiento al condicionar la emisión de una decisión sobre el fondo del asunto en el proceso. En ese marco, formulada la apelación incidental contra la resolución que resuelve una excepción, cuando el Tribunal haya determinado diferirlo hasta que se dicte la sentencia de primer grado y deba resolverse junto a la apelación restringida, remitidas las actuaciones al Tribunal de Alzada, el recurso de apelación incidental deberá ser resuelto con carácter previo. De acuerdo a la resolución el Tribunal de Alzada determinará luego si corresponde resolver el recurso de apelación restringida, o la devolución del proceso al Juez o Tribunal de origen”.
+
+Sobre los momentos procesales para la resolución y el tratamiento del Tribunal de alzada cuando se plantea apelación contra la Sentencia y resolución de excepciones de manera conjunta, tal como ocurrió en este caso, esta Sala, mediante Auto Supremo 272/2013-RRC de 17 de octubre, señaló: “Por otro lado, en cuanto a la resolución de apelaciones por el Tribunal de alzada, respecto de recursos interpuestos contra un auto que resuelve una excepción y contra la sentencia, en forma conjunta, si bien el trámite de las apelaciones incidentales y restringidas, tiene un tratamiento diferenciado en el Código de Procedimiento Penal para cada recurso, tomando en cuenta el anterior entendimiento; es decir, la posibilidad de que el juez o tribunal decida diferir la resolución de excepciones o incidentes, para el momento en que corresponda pronunciarse sobre la responsabilidad penal del imputado, se genera la situación de que la Sentencia tiene una doble connotación, pues se trata de una resolución que contiene un pronunciamiento tanto respecto a una excepción o incidente (se entiende de rechazo); y, por otro lado con relación a la responsabilidad penal del imputado, por lo tanto existe fundamentación sobre las dos esferas de análisis en forma independiente.
+
+Ahora bien, al tratarse de una misma resolución, que cuenta con doble plataforma de análisis argumentativo, es plenamente válido que la parte que se considere afectada con ambas determinaciones, pueda plantear y argumentar su recurso contra las dos determinaciones en un mismo actuado, en coherencia con los principios de concentración y economía procesales.
+
+En tal caso, corresponde al Tribunal de alzada, a tiempo de resolver el recurso interpuesto contra una Resolución con esas características, pronunciarse en primer término sobre la admisibilidad y procedencia de la apelación incidental, por cuanto del resultado del pronunciamiento sobre la cuestión incidental, dependerá la resolución sobre la apelación restringida, toda vez que, de determinar la procedencia de la cuestión apelada, en consecuencia revocar lo resuelto por el juzgado o tribunal de sentencia y declarar probada la excepción o incidente, no corresponderá el análisis de la apelación restringida respecto a la Sentencia por efecto de la apelación incidental acogida. Al contrario, de desestimar la apelación incidental, en el mismo Auto de Vista, deberá ingresar a considerar y resolver los fundamentos de la apelación restringida.
+
+Finalmente es pertinente dejar establecido, que conforme las normas relativas al recurso de casación y su procedencia, así como la uniforme jurisprudencia emitida por este Tribunal, lo resuelto respecto de la apelación incidental, no admite recurso de casación”.
+
+Ahora bien, de la revisión de antecedentes, se advierte que en la especie, evidentemente el imputado, entre los argumentos de su apelación restringida, también hizo referencia argumentativa respecto a la Resolución 255/2012 de 24 de julio, que declaró improbados los incidentes de nulidad por defecto absoluto, así como la excepción de falta de acción, siendo que el Tribunal de alzada, a tiempo de emitir Auto de Vista resolviendo la apelación restringida contra la Sentencia, en el mismo fallo se pronunció sobre los argumentos
+
+de la apelación incidental, desestimando los reclamos con los fundamentos contenidos en los puntos 6 y 7 del Auto de Vista 43/2013 de 30 de abril, señalando: “Con relación a la Apelación Incidental, contra la Resolución No. 255/2012 de 24 de julio de 2012; con relación a que el representante legal de Aceite Fino fue el Sr. Jaime Bascón quien dejó de trabajar en diciembre de 2009, sin embargo nunca se ha revocado ni anulado el poder anterior. Señalando que se atentó contra el principio del debido proceso e igualdad de partes, sin embargo no señala específicamente como afectaría los principios del debido proceso e igualdad de partes. Más porque conforme lo establece el Art. 11 del CPP, la víctima puede ser representada por si sola o por intermedio de una abogado, siendo su participación amplía. Asimismo se debe considerar más aún si tenemos presente el principio de prevalencia de las normas sustanciales como cambio de paradigma anterior en el que se consideraba al procedimiento como un fin en si mismo, desvinculando de su nexo con las normas sustanciales, al de ahora donde las garantías del derecho procesal se vinculan imprescindiblemente a la efectividad del derecho sustancial, criterio asumido en el Art. 180 de la Constitución Política del Estado…” (sic), y en el punto 7 de la citada Resolución añadió: “Con relación al incidente de actividad procesal defectuosa, se debe considerar que el Art. 289 del CPP, porque el representante del Ministerio Público habría mencionado otras víctimas. Se debe considerar que dicho extremo acredita solo la agravante y que el representante del Ministerio Público de oficio debe realizar la respectiva persecución penal por esos hechos conforme lo establece el Art. 16 del CPP. Más aún cuando se le ha dado la posibilidad al recurrente de defenderse respecto a esos hechos. No habiéndose cumplido los requisitos establecidos en la teoría de nulidades. Por no señalar sufrida por el recurrente con la mención de las otras víctimas, requisito indispensable para considerar una posible nulidad” (sic).
+
+Como se observa, el Tribunal de alzada se pronunció expresamente sobre los aspectos reclamados de la Resolución que resolvió la excepción y el incidente de nulidad, dando respuesta a los fundamentos insertos en el memorial de apelación, por lo que se concluye que en el caso en examen, no se presenta el mismo supuesto de hecho al del precedente invocado, pues en la problemática analizada por el Auto Supremo 152/2012 de 20 de junio, el Tribunal de casación evidenció incongruencia omisiva por parte del Tribunal de alzada, quien había incumplido su obligación de pronunciarse también sobre la apelación incidental, ingresando con ello en una evidente vulneración al debido proceso, en sus vertientes de derecho de recibir respuesta oportuna de los tribunales y el de impugnación, lo que no se presenta en el caso en examen.
+
+Finalmente, si bien en el Auto de Vista recurrido, según el orden de la exposición de los fundamentos, primero se dio respuesta a los argumentos de la apelación restringida y posteriormente a los de la apelación incidental; empero, al haberse constatado que no eran atendibles ninguno de los argumentos planteados por el recurrente, el hecho de no resolver previamente la apelación incidental, no trastoca derecho alguno del imputado, pues el Tribunal de alzada dio respuesta a todos sus reclamos, no generando resultado dañoso alguno la técnica empleada por el Tribunal de alzada, pues desestimó expresamente los argumentos de la apelación contra el Auto interlocutorio, lo contrario hubiera ocurrido de haberse acogido la apelación incidental, lo que no sucedió, por lo que no habiendo omisión de pronunciamiento, se concluye en la inexistencia de contradicción entre el Auto de Vista impugnado con el Auto Supremo invocado como precedente por el imputado en su recurso de casación.
+
+En definitiva, al haberse establecido que el precedente invocado no tiene una situación de hecho similar al contenido en el Auto de Vista impugnado; y, por lo tanto no existiendo contradicción en los términos previstos por el art. 416 del CPP, en estricta aplicación de la ley, corresponde declarar infundado el recurso de casación sujeto de examen.
+
+POR TANTO
+
+La Sala Penal Segunda del Tribunal Supremo de Justicia, con la facultad conferida por el art. 42.I.1 de la LOJ y lo previsto por el art. 419 del CPP, declara INFUNDADO el recurso de casación interpuesto por Roberto Rodolfo Valverde Olmos.
+
+Regístrese, hágase saber y devuélvase.
