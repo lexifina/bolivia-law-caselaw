@@ -1,0 +1,82 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-02-27
+number: "Auto Supremo 12/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/social/social-IV/2014/as201432012L.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Social IV"
+expediente: "347/2009"
+accion: "Recurso : Casación"
+proceso: "Coactivo Fiscal"
+distrito: "La Paz"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Social IV, Auto Supremo 12/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+SALA SOCIAL Y ADMINISTRATIVA LIQUIDADORA SEGUNDA
+
+Auto Supremo Nº : 012 /2014
+
+Fecha : Sucre, 27 de febrero de 2014
+
+Distrito : La Paz
+
+Expediente : 347/2009
+
+Partes : Gobierno Municipal de La Paz c/Carmela Silvia Usquiano, Luis Alberto Valle Ureña y Daniel Quevedo Villagomez.
+
+Proceso : Coactivo Fiscal
+
+Recurso : Casación
+
+VISTOS: El Recurso de Casación en el fondo de (fs. 711 a 714 y vta.), interpuesto por el Gobierno Municipal de La Paz, representado legalmente por Amparo Morales Panoso, contra el Auto de Vista N° 176/2009 SSA. II de 11 de agosto de 2009 (fs. 708 a 709 y vta.), pronunciado por la Sala Social y Administrativa Segunda de la Corte Superior del Distrito Judicial de La Paz, dentro del proceso Coactivo Fiscal en aplicación de los incs. d) y h) del art. 77 de la Ley de Sistema de Control Fiscal, seguido por el Gobierno Municipal de La Paz contra Carmela Silva Usquiano, Luis Alberto Valle Ureña y Daniel Quevedo Villagomez, el Auto de concesión del recurso de fs. 719, los antecedentes del proceso; y,
+
+CONSIDERANDO I: Que, tramitado el proceso Coactivo Fiscal, en base a los informes de auditoría N° L215N0011 10046 G21 y Complementario No. GL/EP22/L96 C2 practicada por el Gobierno Municipal de La Paz y Dictamen de Responsabilidad Civil No. CGR-1/D-063/2000 aprobado por el Contralor General de la República, por apropiación y disposición arbitraria de bienes patrimoniales del Estado y percepción indebida de sueldos, salarios, honorarios, dietas y otras remuneraciones análogas con fondos del Estado, determinándose indicios de responsabilidad civil conforme el art. 31 - b y c) de la Ley No. 1178, en aplicación del art. 77 - d) y h) de la Ley del Sistema de Control Fiscal.
+
+En virtud de lo anterior, la Juez Cuarto de Partido Administrativo, Coactivo Fiscal y Tributario de la ciudad de La Paz, emitió la Sentencia No. 029/2008 de 9 de agosto de 2008 (fs. 690 a 694), declarando probada en parte la demanda Coactiva Fiscal de (fs. 653 a 655), interpuesta por el Gobierno Municipal de La Paz contra Carmela Silva Usquiano en forma solidaria con Daniel Quevedo Villagomez y Luis Alberto Valle Ureña, conminando a los coactivados, al pago de $us. 826.69 más intereses y costas, manteniendo las medidas precautorias adoptadas contra los mencionados coactivados y, declara probada la excepción perentoria de prescripción opuesta por el coactivado Daniel Quevedo Villagomez, excluyéndolo del auto interlocutorio de admisión de demanda, levantando las medidas precautorias adopatadas contra éste coactivado.
+
+En grado de apelación, formulada por el Gobierno Municipal de La Paz (fs. 695 a 697), la Sala Social y Administrativa Segunda de la Corte Superior de Distrito Judicial de La Paz, mediante Auto de Vista No. 176/2009 SSA. II de 11 de agosto de 2009 (fs. 708 a 709 y vta.), revocó la Sentencia No. 029/2008 de 9 de agosto de 2008, y deliberando en el fondo declaró improbada la demanda Coactiva Fiscal de (fs. 653 a 655), y probada la excepción perentoria de prescripción; dejando sin efecto la Nota de Cargo No. 92/03 de fs. 657, disponiendo levantar las medidas precautorias dispuestas contra los coactivados.
+
+Que, contra el referido Auto de Vista, el Gobierno Municipal de La Paz legalmente representado por Amparo Morales Panoso, interpuso Recurso de Casación en el fondo (fs. 711 a 714 y vta.), en el que fundamenta:
+
+Alega error en la valoración de la prueba, ya que el Tribunal de Alzada no valoró correctamente la prueba ofrecida por la entidad coactivante consistente en los informes de auditoría y complementarios aprobados por el Contralor General de la República que determinó Responsabilidad Civil contra los señores Carmela Silva Usquiano, Luis Alberto Valle Ureña y Daniel Quevedo Villagomez y, la confesión espontánea del demandado Daniel Quevedo, constituyendo su declaración expresa una interrupción de la prescripción.
+
+Aduce la falta de fundamentación jurídica en el Auto de Vista cuestionado limitándose a mencionar el art. 446 del Código Civil sin realizar ningún análisis al respecto.
+
+Acusa la vulneración del art. 324 de la Constitución Política del Estado que expresa la imprescriptibilidad de las deudas por daños económicos al Estado, por lo que no podría declararse probada una excepción de prescripción dentro de un Proceso Coactivo Fiscal liberándolos de su responsabilidad civil a personas que causaron daño económico al Gobierno Municipal de La Paz.
+
+Concluyó el memorial del recurso, solicitando a este Tribunal Supremo case el Auto de Vista recurrido y, deliberando en el fondo declarar improbada la excepción de prescripción, y probada la demanda Coactiva Fiscal del Gobierno Municipal de La Paz.
+
+CONSIDERANDO II: Que, así expuestos los fundamentos del Recurso de Casación, para su resolución es menester realizar las siguientes consideraciones:
+
+Que, la prescripción liberatoria consiste en la extinción de la acción emergente de un derecho subjetivo producido por la inacción de su titular durante el lapso señalado por ley (10 años). La prescripción no afecta al derecho en sí, sino priva al acreedor de la acción, con lo cual la obligación de la acción queda relegada a la condición de meramente natural.
+
+La prescripción como institución general que afecta a toda clase de derechos, es definida por Manuel Osorio en el Diccionario de Ciencias Jurídicas, Políticas y Sociales como: "caducidad de los derechos en su eficacia procesal, por haber transcurrido los plazos legales para su posible ejercicio." o como Máximo Castro lo conceptúa: "Un medio de liberarse de las consecuencias penales y civiles de una infracción penal o conducta penal por efecto del tiempo y en las condiciones exigidas por ley, siendo el transcurso del tiempo el factor predominante para que opere esta excepción; y que conforme indica Soler, encuentra su fundamento en el transcurso del tiempo, en la desaparición de los rastros y efectos del delito, en la presunción de la buena conducta y en el olvido social del hecho, entre otros aspectos.".
+
+Los dos elementos exigidos por ley para configurar la prescripción son: a) el transcurso del término legal preestablecido y, b) la inacción o silencio -se entiende voluntario- del acreedor durante ese plazo. La prescripción reviste orden público, porque las partes no pueden introducir alteraciones al régimen creado por la ley; de este modo las partes no podrán establecer otras causas de suspensión, interrupción, modificar los efectos jurídicos reconocidos por la Ley, aplicar o reducir el plazo de prescripción, variar el curso del plazo, renunciar anticipadamente a la prescripción.
+
+En ese marco, el art. 40 de la Ley N° 1178 Ley de Administración y Control Gubernamentales SAFCO de 20 de julio de 1990 señala: “Las acciones judiciales y obligaciones emergentes de la responsabilidad civil establecida en la presente Ley, prescribirán en diez años computables a partir del día del hecho que da lugar a la acción o desde la última actuación procesal. El plazo de la prescripción se suspenderá o se interrumpirá de acuerdo con las causas y en la forma establecida en el Código Civil. Para la iniciación de acciones por hechos o actos ocurridos antes de la vigencia de la presente ley, este término de prescripción se computará a partir de la fecha de dicha vigencia.” (las negrillas son añadidas).
+
+Que, el instituto de la prescripción, se encuentra establecida en el art. 1492 del Código Civil que establece: “Los derechos se extinguen por la prescripción cuando su titular no los ejerce durante el tiempo que la ley establece”. Asimismo el régimen de la prescripción es de orden público y por ello inmodificable, así lo instituye el art. 1495 del referido cuerpo normativo. Esta normativa legal nos sitúa frente a la prescripción extintiva; es decir, el modo de liberarse de una obligación por el transcurso del tiempo en las condiciones determinadas por la ley.
+
+A su vez, el art. 1503 del Código Civil, instituye que: “I. La prescripción se interrumpe por una demanda judicial, un decreto o un acto de embargo notificados a quien se quiere impedir que prescriba, aunque el juez sea incompetente. II La prescripción se interrumpe también por cualquier otro acto que sirva para constituir en mora al deudor”. Debiendo considerarse el plazo desde cuando surge la acción u omisión de los presuntos autores, es decir, que el inicio del cómputo para la prescripción se da a partir de la fecha en la que se ha causado el daño económico al Estado, hasta cuando se notifica a los coactivados con una demanda judicial, un decreto o un acto de embargo, no interrumpiendo el término para prescribir los actos administrativos, los actos previos al informe de auditoría o la simple presentación de la demanda y su cargo respectivo.
+
+En ese contexto, de los antecedentes procesales, se advierte que el acto que dio lugar al inicio de la responsabilidad civil atribuido a los coactivados, determinado en el Informe Preliminar de Auditoría No. L215N0011 10046 G21, Informe Complementario No. GL/EP22/L96 C2, data de las gestiones 1994 y 1995, por lo que se establece que ésta última gestión se toma en cuenta para el cómputo de la prescripción. Por otra parte, se evidencia que cursa a fs. 653 a 655 la demanda coactiva social de 8 de septiembre de 2003, incoada por el Gobierno Municipal de La Paz contra Carmen Silva Usquiano en forma solidaria con Daniel Quevedo Villagomez y Luis Alberto Valle Ureña, demanda con la que se notificó mediante Cédula en fecha 24 de mayo de 2006 (fs. 666) a Luis Alberto Valle Ureña, el 22 de noviembre a Daniel Quevedo Villagomez (fs. 674) y el 19 de noviembre de 2007 a Carmela Silva Usquiano (fs. 684), y teniendo presente por tanto que ha transcurrido a partir de los hechos generadores de la responsabilidad civil (gestión 1994 - 1995) hasta la notificación con la demanda, se evidencia que transcurrieron más de 10 años sin que la entidad coactivante haya hubiese prevenido en su momento la interrupción de la prescripción conforme establece el art. 1503 del Código Civil, concluyéndose que los de instancia resolvieron correctamente al declarar probada la excepción de prescripción opuesta por uno de los coactivados, conforme determina el art. 40 de la Ley No. 1178, que es una sanción que nuestro legislador ha previsto en contra de la entidad actora, ante la desidia con relación a la recuperación de determinados emolumentos que correspondería reintegrar al Estado. Por otra parte el art. 15 de la Ley de Procedimiento Coactivo Fiscal aprobado por Decreto Ley 14933 de 29 de septiembre de 1977 elevado a rango de Ley por disposición del art. 52 de la Ley No. 1178 dispone que: “La citación personal del coactivado, por cedulón o por edictos tendrá el carácter de emplazamiento (…).
+
+Con relación a la acusación sobre la vulneración del art. 324 de la Constitución Política del Estado de 2009, al establecer “No prescribirán las deudas por daño económico causados al Estado” es preciso señalar que las Sentencias Constitucionales N° 0344/2010-R de 15 de junio y N° 1795/2010-R de 25 de octubre, entre otras, señalan que: “El artículo 33 de la CPE abrogada disponía que la ley solo tiene efecto para lo venidero; y no así retroactivo, excepto en materia social cuando lo determine expresamente, y en materia penal cuando beneficie al delincuente, es decir, uno de los principios más elementales que rigen la aplicación de la ley es su irretroactividad, que significa que ésta no tiene efectos hacia el pasado en el tiempo; y que sus efectos solo operan después de la fecha de su promulgación, así lo instituye el art. 123 de la Constitución Política del Estado. El fundamento jurídico del principio de irretroactividad, es la necesidad de dar estabilidad al ordenamiento jurídico, porque sin el mencionado principio se presentan confusiones sobre la oportunidad de regulación, de suerte que en muchas ocasiones con una conveniencia presente se regulaba una situación pasada, que resultaba exorbitante al sentido de la justicia, por falta de adecuación entre el supuesto hecho y la consecuencia jurídica”; materializando también uno de los principios fundamentales del derecho como es la seguridad jurídica, que se encuentra contenido en el art. 178 de la Carta Política del Estado vigente.
+
+En ese contexto, el art. 324 de la Constitución Política del Estado de 2009, no puede aplicarse a hechos o actos realizados con anterioridad a su vigencia, toda vez que la actual Carta Magna no se encontraba vigente al momento del acaecimiento de los hechos generadores de responsabilidad civil que se juzga, por cuanto el Dictamen de Responsabilidad Civil No. CGR-1/D-063/2000 fue resultado de las auditorías a los periodos 1994 a 1995 sobre gastos de pasajes y viáticos, pago de horas extraordinarias, pago de asesores, dietas, pago al seguro privado y gastos de caja chica de las gestiones 1994 y 1995, habiéndose notificado a los coactivados con la demanda el año 2006 y 2007, fechas que resultan anteriores a la vigencia de la Carta Política del Estado de 2009 vigente.
+
+En ese marco, el Tribunal de Apelación, realizó una correcta interpretación de la norma aplicable en el tiempo, al declarar probada la excepción de prescripción planteado por uno de los coactivados amparado en la norma que subyace en el art. 40 de la Ley No. 1178, norma aplicable y vigente al momento de la comisión de los hechos, así como la Constitución Política del Estado de 1967, concluyéndose que las denuncias al respecto resultan infundadas.
+
+Por otra parte, en cuanto a la supuesta falta o error en la valoración de la prueba, la Corte Suprema de Justicia ha señalado en su uniforme jurisprudencia que la apreciación y valoración de la misma es facultad privativa de los juzgadores de instancia, en cumplimiento de la disposición contenida en el art. 397 del Código de Procedimiento Civil, debiendo apreciarlas de acuerdo a su prudente criterio o sana crítica siendo incensurable en casación; y que excepcionalmente podrá producirse una revisión o revaloración de la prueba, en la medida en que en el recurso se acuse y se pruebe la existencia de error de hecho o de derecho, de acuerdo con la regla que establece el inc. 3) del art. 253 del Código de Procedimiento Civil, que textualmente señala: "Cuando en la apreciación de las pruebas se hubiere incurrido en error de derecho o error de hecho. Este último deberá evidenciarse por documentos o actos auténticos que demostraren la equivocación manifiesta del juzgador." Nótese que la disposición citada expresa que deberán cumplirse dos condiciones; es decir, que deberá demostrarse el error por documentos o actos auténticos, que a su vez demuestren la equivocación manifiesta del juzgador, lo que en la especie no sucedió; simplemente se acusó de manera general
+
+En ese marco legal, así analizados los hechos, se concluye que el Auto de Vista se ajustó a las normas legales en vigencia, y no se observa vulneración de norma legal alguna, correspondiendo dar cumplimiento a los arts. 271 inc. 2) y 273 del Código de Procedimiento Civil, aplicable por mandato de los arts. 1 y 24 de la Ley de Procedimiento Coactivo Fiscal (Decreto Ley 14933 de 29 de septiembre de 1977).
+
+POR TANTO: La Sala Social y Administrativa Liquidadora Segunda del Supremo Tribunal de Justicia, con la facultad prevista en la Disposición Transitoria Octava y el Num. 1 del Parg. I del art. 42, ambos de la Ley del Órgano Judicial, así como del art. 8 de la Ley Nº 212 de 23 de diciembre de 2011, y la Resolución Presidencial emitida por el Presidente del Tribunal Supremo de Justicia, Nº 002/2013-PDCIA-T.S.J/M.S.L. de 19 de julio de 2013, Declara: INFUNDADO el Recurso de Casación en el fondo de (fs.711 a 714 y vta.), sin costas, en aplicación del art. 39 de la Ley No. 1178 de 20 de julio de 1990 (SAFCO).
+
+REGÍSTRESE, NOTIFÍQUESE Y DEVUÉLVASE.
+
+MAGISTRADO RELATOR: Dr. Delfin Humberto Betancourt Chinchilla
