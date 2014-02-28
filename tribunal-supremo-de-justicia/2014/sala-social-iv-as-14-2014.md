@@ -1,0 +1,93 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-02-28
+number: "Auto Supremo 14/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/social/social-IV/2014/as201432014L.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Social IV"
+expediente: "351/2009"
+accion: "Recurso : Casación"
+proceso: "Reclamación sobre Reembolso de Gastos Médicos"
+distrito: "La Paz"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Social IV, Auto Supremo 14/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+SALA SOCIAL Y ADMINISTRATIVA LIQUIDADORA SEGUNDA
+
+Auto Supremo N° : 014/2014
+
+Fecha : Sucre, 28 de febrero de 2014
+
+Distrito : La Paz
+
+Expediente N° : 351/2009
+
+Partes : Alejandro Toro Canedo c/ Caja de Salud de la Banca Privada
+
+Proceso : Reclamación sobre Reembolso de Gastos Médicos
+
+Recurso : Casación
+
+VISTOS: El Recurso de Casación en el fondo de fs. 234 a 237, interpuesto por Enrique Suárez Arce y Javier Diez de Medina Valle, en representación legal de la Caja de Salud de la Banca Privada, en virtud del Testimonio de Poder Nº 459/2009, otorgado por ante la Notaría de Fe Pública Nº 056 de Primera Clase, del Distrito Judicial de La Paz (fs. 238 a 242), del Auto de Vista RES.A.V. Nº 167/09-SSA-I de 17 de agosto de 2009 (fs. 230 a 231), pronunciado por la Sala Social y Administrativa Primera de la Corte Superior del Distrito Judicial de La Paz, en el proceso de Reclamación sobre Reembolso de Gastos Médicos seguido por Alejandro Toro Canedo contra la entidad recurrente, el memorial de respuesta de fs. 249 a 252, el Auto que concede el Recurso de fs. 249 vta., los antecedentes del proceso; y,
+
+CONSIDERANDO I: Que, tramitado el proceso administrativo, la Comisión Nacional de Prestaciones de la Caja de Salud de la Banca Privada, emitió la Resolución Nº 113/2007 de 7 de mayo de 2007 (fs. 129 a 130), por la que resuelve RECHAZAR la solicitud de Reembolso de Gastos Médicos en la suma de $us.6.800.- por concepto de atención en el exterior del país, por no cumplir con los requisitos establecidos por la Ley; contra dicha Resolución el interesado interpone Recurso de Reclamación, el mismo que es resuelto mediante Resolución de Directorio Nº 085/2007 de 4 de junio de 2007, que resuelve CONFIRMAR EN TODAS SUS PARTES la Resolución Nº 113/2007 de 7 de mayo de 2007 (fs. 129 a 130), emitida por la Comisión Nacional de Prestaciones de la Caja de Salud de la Banca Privada.
+
+En grado de Apelación el asegurado mediante memorial de fs. 179 a 184 apela en contra de la Resolución emitida por la Comisión Nacional de Prestaciones de la Caja de Salud de la Banca Privada, éste fue resuelto mediante Auto de Vista RES.A.V. Nº 167/09-SSA-I de 17 de agosto de 2009 (fs. 230 a 231), pronunciado por la Sala Social y Administrativa Primera de la Corte Superior del Distrito Judicial de La Paz, REVOCANDO la Resolución Nº 085/2007 y deliberando en el fondo dispone se proceda al reembolso y devolución de gastos médicos realizados por el apelante hasta el monto total de $us 6.800.- en el plazo de 30 días, sin responsabilidad por ser excusable.
+
+El citado fallo judicial, motivó a los representantes legales de la entidad demandada a la interposición de Recurso de Casación en el fondo de fs. 234 a 237, en el que señalan:
+
+Que, es evidente que los médicos especialistas de la Caja de Salud de la Banca Privada definen que el tratamiento definitivo a la enfermedad que adolecía el asegurado es quirúrgico en un centro especializado y por no existir en Bolivia recomiendan se indague en el exterior. Dicha recomendación es de conocimiento del paciente y sus familiares, en razón a que como interesados son los únicos que pueden decidir, debiendo cumplir normas hospitalarias así como la normativa vigente que rige la materia, como es el art. 75 del Reglamento de Prestaciones de la Caja de Salud de la Banca Privada, concordante con el art. 349 del Reglamento al Código de Seguridad Social, que determinan que la Comisión de Prestaciones, tiene competencia y atribuciones para reconocer prestaciones médicas a los asegurados en base a las recomendaciones de los médicos y a lo dispuesto por el Código de Seguridad Social, su Reglamento, disposiciones conexas y complementarias y es dentro de ese ámbito de aplicación que protege la salud de su población asegurada.
+
+Manifiestan, que el Tribunal Ad quem no realizó una correcta aplicación del art. 45 del Reglamento al Código de Seguridad Social, que dispone: “la Caja no está autorizada a enviar por su cuenta enfermos al exterior de la República…” Inclusive, cuando sea de comprobada necesidad es necesaria la autorización previa de la Comisión de Prestaciones, conforme determina los arts. 42 y 43 del citado cuerpo de leyes, normativa que concuerda con el art. 20 del Código de Seguridad Social que alude el Tribunal Ad quem.
+
+Aducen, que en resguardo de los derechos fundamentales del asegurado, se le otorgó las atenciones médicas requeridas en nuestro país, asimismo se fue averiguando sobre centros especializados para recomendar al paciente; empero éste caprichosamente solicitó su alta médica, para irse al exterior, habiéndosele otorgado certificado de incapacidad temporal dentro del Régimen de Corto Plazo. Aseveran, que el Tribunal Ad quem pretende desconocer la nota de fs. 188 que señala: “… no corresponde el reembolso por los gastos médicos que la familia asumirá, por voluntad propia, en el extranjero”, documento que fue firmado tanto por el asegurado como por su hermano, pero no fue valorado por el Tribunal de Apelación.
+
+Por otra parte el Tribunal de alzada realiza una errónea interpretación de los informes médicos de fs. 91 a 101, en los cuales se establece el estado de salud del asegurado, los mismos que en ningún momento, menos la Junta Médica determinó la urgencia o emergencia del tratamiento del señor Toro Canedo, toda vez que la misma se encontraba estabilizada.
+
+Asimismo, aducen que se omite considerar la Auditoría Médica de fs. 113 a 111, la que descarta la situación de emergencia, considerando la decisión asumida por el paciente –precipitada-, por lo que coligen, que en todo momento se ha materializado el pleno ejercicio del derecho a la vida y a la salud, otorgándole todas las atenciones y condiciones necesarias.
+
+Observan la aplicación del art. 42 del Código de Seguridad referido a la Renta de Vejez, por cuanto el caso en análisis es el reembolso por atención médica particular en el extranjero; igualmente les extraña la aplicación del Principio de Primacía de la Realidad referido a la relación laboral aspecto que no se cuestionó.
+
+Finalmente, asevera que el Tribunal Ad quem vulneró e infringió el art. 20 del Código de Seguridad Social y los arts. 42, 43 y 45 del Reglamento al Código de Seguridad Social, por lo que solicita se CASE el Auto de Vista recurrido y deliberando en el fondo se rechace el Recurso de Reclamación planteado por el asegurado y se mantenga firme y subsistente la Resolución N° 85/2007 de 4 de junio de 2007, sea con costas y formalidades de ley.
+
+CONSIDERANDO II: Que, así expuestos los fundamentos del Recurso, para su Resolución es menester realizar las siguientes consideraciones:
+
+Previo al análisis de los fundamentos del Recurso planteado, se colige que el mismo contiene una relación de hechos que carece de técnica jurídica y pericia procesal, limitándose a enunciar disposiciones legales de la materia, más no cumple con la fundamentación adecuada, concreta y precisa, por lo que carece de una verdadera crítica legal a la Resolución de Vista impugnada; sin cumplir el mandato expreso de los arts. 253, en relación al 258 -2) ambos del Código de Procedimiento Civil; no obstante de estas limitaciones se ingresa al fondo de la litis a objeto de dar una respuesta oportuna a las partes en litigio.
+
+Que, resolviendo el Recurso de Casación en el fondo, de la revisión de los antecedentes del proceso, se evidencia que el punto de controversia radica en determinar si corresponde o no el reembolso de gastos médicos en favor del asegurado, por parte de la Caja de Salud de la Banca Privada. Al respecto y conforme la pretensión de la parte recurrente, se hace necesario realizar las siguientes puntualizaciones de orden legal:
+
+Que, el art. 1 del Código de Seguridad Social, señala que dicha normativa: “…tiende a proteger la salud del capital humano del país, la continuidad de sus medios de subsistencia, la aplicación de medidas adecuadas para la rehabilitación de las personas inutilizadas y la concesión de los medios necesarios para el mejoramiento de las condiciones de vida del grupo familiar.”
+
+Asimismo, el art. 14 del Código de Seguridad Social, estipula que: “En caso de enfermedad, reconocida por los servicios médicos de la Caja, el asegurado y los beneficiarios tienen derecho a las prestaciones en especie que dichos servicios consideren indispensables para la curación, o sea la necesaria asistencia médica y dental, general y especializada, quirúrgica, hospitalaria y al suministro de medicamentos que requiera el estado del enfermo.” Esta disposición debe ser interpretada en el contexto según el cual el régimen de seguridad social, está inspirado en los principios de universalidad, solidaridad, unidad de gestión, económica, oportunidad y eficacia, todos ellos están dirigidos y tienen por finalidad preservar el bien jurídico protegido y consagrado por el orden constitucional como es el derecho a la vida, protegiendo la salud de los asegurados.
+
+Que, los arts. 20 del Código de Seguridad Social, 33 y 42 del Reglamento del Código de Seguridad social, autorizan al asegurado el empleo de servicios sanitarios particulares en los lugares donde la Caja no disponga de los servicios sanitarios necesarios para la curación, reconociendo el derecho a las prestaciones en especie que dichos servicios y el reconocimiento de parte de la Caja a reembolsar el costo que hubiera tenido dicha atención quirúrgica.
+
+Que, el invocado art. 45 del Reglamento al Código de Seguridad Social, dispone: “la Caja no está autorizada a enviar por su cuenta enfermos al exterior de la República para su tratamiento, examen u otra atención de cualquier naturaleza, debiendo otorgar todas las prestaciones sanitarias en sus propios centros o en los servicios particulares instalados en la República.” Esta disposición legal no fue base legal de las Resoluciones emitidas en Sede Administrativa ni Jurisdiccional, por lo que al no ser invocada en las instancias citadas no corresponde su aplicación ni su consideración.
+
+Que, el Auto de Vista recurrido al revocar la Resolución de Directorio Nº 085/2007 de 04 de junio de 2007, aplicó correctamente los arts. 20 del Código de Seguridad Social, 42 y 43 de su Reglamento, no obstante la inexistencia de la autorización para la atención medica particular del asegurado, debido a que conforme a informe de la Junta Médica de fs. 91, se define que el tratamiento definitivo del paciente es quirúrgico en un Centro Especializado, y por no existir dicho centro en Bolivia, se sugiere indagar en el extranjero, criterio que es compartido con la nota del Jefe médico Regional La Paz (fs.106) en el que se pone de manifiesto la emergencia médica del sangrado digestivo, asimismo la nota emitida por el Gerente Médico de la Caja establece que: “el médico tratante y la junta médica en base a los antecedentes, concluyen que el paciente es portador de una hipertensión portal severa, con sangrado procedente de las várices gástricas, secundaria a trombosis del árbol esplenoportal, por lo tanto ante un nuevo episodio de hemorragia se define como tratamiento definitivo el quirúrgico en un centro especializado y se sugiere indagar en el exterior”, en ese sentido se recomienda que la cirugía de la trombosis portal, se la efectúe en un Centro Especializado en Transplante Hepático; documentos que permiten establecer el delicado estado de salud del asegurado con evidente riesgo de perder la vida.
+
+Que, la Resolución recurrida reconoce que por razones de fuerza mayor que impidieron ser tratado de su afección en la Caja de Salud de la Banca Privada y otros Centros de Salud del país, es que el asegurado tomó los servicios particulares en el exterior del país por las circunstancias anotadas para resguardar su vida, quedando claro, por los antecedentes que el Auto de Vista recurrido adecuó su resolución conforme a las leyes, al no haberse regularizado el procedimiento por la entidad aseguradora para la autorización de la atención médica del paciente de acuerdo al art. 20 del Código de Seguridad Social y para el cumplimiento de los requisitos de los arts. 42 y 43 del Reglamento del Código de Seguridad Social.
+
+En el caso presente, si bien es cierto, el asegurado fue atendido en la Fundación Favoloro de Buenos Aires Argentina, sin embargo, no existe documentación que acredite que contaba con autorización expresa de la Comisión de Prestaciones de la Caja de Salud de la Banca Privada, como preceptúa la norma citada, aspectos que fueron omitidos por parte del solicitante, sin que por ello sean evidentes las vulneraciones que se acusa en el Recurso de Casación deducido por la Caja de Salud de la Banca Privada y es que debe tenerse en cuenta que la potestad jurisdiccional no se agota con la aplicación mecánica de las normas, sino que exige discriminar los distintos aspectos del hecho sometido a conocimiento del juzgador a fin de lograr en cada hipótesis la justicia concreta del caso, como aconteció en la especie.
+
+Que, no obstante la claridad del fallo y de las disposiciones legales en que se funda la decisión de alzada, la entidad demandada denuncia la violación de los arts. 20 del Código de Seguridad Social y 42, 43 y 45 de su Reglamento, alegando que no se debió otorgar el reembolso solicitado por el asegurado, en virtud a que fue atendido por un Centro Hospitalario en el exterior del país y sin la autorización de la Comisión Nacional de Prestaciones, aseveración que ciertamente no condice con la realidad fáctica del caso, por cuanto si bien es necesaria la resolución de parte del ente gestor (Comisión de Prestaciones) que autorice la atención de una persona asegurada por otro nosocomio, más esta formalidad no puede sobreponerse cuando se encuentra en peligro la vida del asegurado, pues razonar en contrario, importaría el desconocimiento de todos los principios que sustentan la Seguridad Social, particularmente el derecho a la vida consagrado en el art. 7º inc. a) de la Constitución Política del Estado de 1967, vigente al momento en que ocurrieron los hechos que dieron lugar al presente proceso.
+
+Que, en el presente caso, se trasunta en la atención médica especializada de otro centro médico particular en el exterior del país, ya que la Caja de Salud de la Banca Privada, no contaba con el equipo médico especializado e instrumentos necesarios para la atención que requería el paciente, ni existía otro centro especializado en el país; aspecto que sin fundamento niega la entidad demandada, pretendiendo anteponer a la urgencia de la intervención (derecho a la vida), la falta de autorización de la Comisión Nacional de Prestaciones.
+
+El derecho a la vida, como lo ha expresado el Tribunal Constitucional en su SC Nº 411/2000-R, “el derecho a la vida es el origen de donde emergen los demás derechos, por lo que su ejercicio no puede ser obstaculizado por procedimientos burocráticos ni sujeto a recursos previos, más aún cuando su titular se encuentra en grave riesgo de muerte. Por ello, además de proclamarlo, la Ley Fundamental instituye mecanismos de protección para el ejercicio real y efectivo del derecho a la vida, cuando, en su art. 158, obliga al Estado a defender el capital humano, protegiendo la salud de la población, asegurando la continuidad de sus medios de subsistencia y rehabilitación de las personas inutilizadas, obligando también al Estado a establecer un “régimen de seguridad social” inspirado en los principios de universalidad, solidaridad, unidad de gestión, economía, oportunidad y eficacia”.
+
+Asimismo, sobre el derecho a la salud y a la seguridad social, la Sentencia Constitucional Nº 26/2003-R ha precisado: “El derecho a la salud es aquel derecho por virtud del cual la persona humana y los grupos sociales -especialmente la familia- como titulares del mismo, pueden exigir de los órganos del Estado, en cuanto sujetos pasivos, que establezcan las condiciones adecuadas para que aquellos puedan alcanzar un estado óptimo de bienestar físico, mental y social y garanticen el mantenimiento de esas condiciones. El derecho a la salud no significa solamente el derecho a estar en contra de la enfermedad sino el derecho a una existencia con calidad de vida.”
+
+En ese contexto, la vida y la salud como derechos humanos esenciales, está presente y señalada no sólo en la Constitución Política del Estado, sino también en Tratados Internacionales, como los arts. 3 de la Declaración Universal de Derechos Humanos, 4 de la Convención Americana sobre Derechos Humanos ratificada por Bolivia mediante Ley No.1430 de 11 de febrero de 1993, 1 de la Declaración Americana de los Derechos y Deberes del hombre, 6 del Pacto Internacional de Derechos Civiles y Políticos y 12 del Pacto Internacional de Derechos Económicos, Sociales y Culturales a estos dos instrumentos internacionales Bolivia se adhirió mediante Decreto Supremo No. 18950 de 17 de mayo de 1982.
+
+Que, en este marco legal, se concluye que el Auto de Vista recurrido se ajusta a las disposiciones legales en vigencia y no se observa violación de norma legal alguna; al contrario, realiza una correcta interpretación y aplicación de las normas legales citadas. Por consiguiente, habiendo el Tribunal de Alzada, obrado sin incurrir en las violaciones acusadas en el Recurso de fs. 234 a 237, corresponde resolver conforme previene el art. 273 del Código de Procedimiento Civil, con la facultad remisiva prevista de los arts. 630 y 633 del Reglamento al Código de Seguridad Social.
+
+POR TANTO: La Sala Social y Administrativa Liquidadora Segunda del Supremo Tribunal de Justicia, con la facultad prevista en la Disposición Transitoria Octava y el Num. 1 del Parág. I del art. 42, ambos de la Ley del Órgano Judicial, así como del art. 8 de la Ley Nº 212 de 23 de diciembre de 2011 y la Resolución Presidencial del Tribunal Supremo de Justicia, Nº 002/2013-PDCIA-T.S.J./M.S.L. de 19 de julio de 2013, Declara: INFUNDADO el Recurso deducido a fs. 234 a 237 y vta., sin costas en aplicación del art. 39 de la Ley No.1178.
+
+REGÍSTRESE, NOTIFÍQUESE Y DEVUÉLVASE.
+
+MAGISTRADO RELATOR: Dr. Delfin Humberto Betancourt Chinchilla
+.
