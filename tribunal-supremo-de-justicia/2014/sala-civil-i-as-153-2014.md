@@ -1,0 +1,107 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-04-16
+number: "Auto Supremo 153/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/civil/civil-I/2014/as201421153.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Civil I"
+expediente: "LP-5-14-S"
+proceso: "Nulidad de Escritura Pública, reivindicación más pago de daños y"
+distrito: "La Paz"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Civil I, Auto Supremo 153/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+S A L A C I V I L
+
+Auto Supremo: 153/2014
+
+Sucre: 16 de abril 2014
+
+Expediente: LP-5-14-S
+
+Partes: Francisca Mendoza Vda. de Quisbert. c/ Esteban Callizaya Ticona y otra.
+
+Proceso: Nulidad de Escritura Pública, reivindicación más pago de daños y
+
+perjuicios.
+
+Distrito: La Paz
+
+VISTOS: El recurso de casación en la forma y en el fondo cursante de fs. 413 a 420 de obrados, interpuesto por Víctor Mendoza Mengoa y Jorge Lima Gutiérrez en representación de su mandante Francisca Mendoza Vda. de Quisbert contra el Auto de Vista Nº 256/2013 de 07 de octubre 2013, cursante de fs. 408 a 410 y vlta., pronunciado por la Sala Civil Tercero del Tribunal Departamental de Justicia de La Paz, dentro el proceso de Nulidad de Escritura Pública, Reivindicación más Pago de Daños y Prejuicios, seguido por Francisca Mendoza Vda. de Quisbert contra Esteban Callizaya Ticona y Máxima Mamani Callizaya; los antecedentes procesales; y:
+
+CONSIDERANDO I:
+
+ANTECEDENTES DEL PROCESO:
+
+Que, el Juez de Partido Mixto Liquidador y Sentencia de Chulumani Distrito La Paz, mediante Sentencia Nº 60/2012 de 19 de noviembre 2012 de fs. 374 a 377, declaró IMPROBADA la demanda de fs. 12-14 presentada por Francisca Mendoza Vda. de Quisbert y PROBADA la demanda reconvencional de fs. 34 a 37 presentada por Esteban Callizaya Ticona y Máxima Mamani Callisaya.
+
+En consecuencia se declara operada la usucapión decenal o extraordinaria en favor de Esteban Callizaya Ticona y Máxima Mamani Callisaya, del bien inmueble ubicado en calle Héroes del Chaco s/n casi en la esquina que da a la plaza principal de la población Huancane, Prov. Sud Yungas del Departamento de La Paz.
+
+Deducida la apelación por la demandante y remitida la misma ante la instancia competente, la Sala Civil Tercera del Tribunal Departamental de Justicia de La Paz, mediante Auto de Vista Nº 256/2013 de 07 de octubre de 2013, confirmó la Sentencia Nº 60/2012 de 19 de noviembre de 2012.
+
+En conocimiento de la determinación de segunda instancia, la demandante interpuso recurso de casación en la forma y en el fondo, mismo que se pasa a analizar.
+
+CONSIDERANDO II
+
+DE LOS HECHOS QUE MOTIVAN LA IMPUGNACIÓN:
+
+Que, existiría denegación o retardación de justicia y perdida de competencia del A quo que estaría demostrado por lo memoriales que habrían presentado, acusando que hicieron aparecer una Sentencia como si hubiera sido despachada en fecha 19 de noviembre de 2012, y que desde la supuesta fecha de la Sentencia hasta el día miércoles 8 de mayo del año 2013 la señora Juez no habría dictado ninguna Sentencia, poniendo a la vista el expediente después de transcurridos 5 meses.
+
+Que, la Resolución o Auto de Vista que confirma la Sentencia, en ningún momento habría considerado la manifiesta denegación y retardación en que habría incurrido la Sra. Juez de Partido de la Provincia Sud Yungas, quien tampoco se habría pronunciado a la denuncia que hizo de que una de las codemandadas, Máxima Mamani de Callizaya había fallecido o muerto a pesar de que habrían hecho su denuncia en su tiempo.
+
+Acusan que se habría probado y demostrado con amplitud el derecho de propiedad la demandante Francisca Mendoza Vda., de Quisbert, pruebas producidas que para nada son consideradas tanto por la ex Juez, como por la Juez A quo la misma que habría incurrido en flagrante plagio de la Sentencia anterior, infringiendo y violando los dispuesto por el art. 401 del Código de Procedimiento Civil, y el art. 1286 del Código Civil, porque hacen una mala apreciación e interpretación errónea de todas las pruebas producidas, así como nada se dice de la prueba cursante de fs. 5 a fs. 11 que demostraría y comprobaría los flagrantes vicios de nulidad y la falsedad del documento.
+
+Que, la minuta a tiempo de suscribirla se considera un documento privado y como se considera un documento privado otorgado por una persona analfabeta que no sabe leer y escribir ni mucho menos firmar necesariamente deben imprimir sus impresiones digitales en presencia de dos testigos que sepan leer y escribir para que suscriban también al pie, así como la persona que firme a ruego, requisitos sin los cuales son nulos, así lo manda el art. 1299 del Código Civil, cuestionando donde más se tenían que demostrar los vicios de nulidad. Que, habría una tal omisión de las pruebas de cargo producidas que cursan en obrados, y que nuevamente incurren en la omisión, mala apreciación y valoración de la pruebas.
+
+Acusan que habría una mala apreciación de las disposiciones legales previstas en los arts. 1299 y 1297 del código Civil, por cuanto el documento de fs. 8, en ningún momento ha sido reconocido por autoridad competente ni ha sido objeto de reconocimiento de firmas y rubricas, y que más por el contrario este documento ha sido elaborado por ante la notaria de fe pública sin cumplir con los requisitos exigidos por el art. 1299 del código Civil, razón por lo que debería ser objeto de nulidad conforme lo dispone el art. 549 inc. 1, 2, 3 del Código Civil.
+
+Que, no se habría valorado la prueba documental de fs. 76 a 124, prueba que demostraría como los demandados han tenido que seguir una acción de Usucapión Quinquenal en el mes de abril del año 2004 sobre el bien inmueble ubicado en calle Héroes del Chaco de la población de Huancane, proceso en el que no se habría hablado de la venta del año 1992, razón por la que la demandante habría iniciado la acción de nulidad de la minuta 06/1999, y que el termino para la demanda reconvencional de usucapión decenal que ha sido Probada en el presente proceso habría sido interrumpido con el apersonamiento de la demandante Francisca Mendoza Vda. de Quisbert a la demanda Ordinaria de Usucapión Quinquenal planteado el año 2004, por cuanto la prescripción se interrumpiría con cualquier acto judicial.
+
+Que, no se consideró la prueba documental de fs. 175 a 192, que demuestra que la señora Francisca Mendoza Vda. de Quisbert ha estado ejerciendo su derecho de propiedad como es el caso de la acción penal interpuesta contra su vecino del lado del inmueble Leocadio Martínez Rondones en febrero de 1998, por lo que de acuerdo al art. 1503 del Código Civil este acto junto a la oposición a la demanda de usucapión quinquenal planteado por Esteban Callizaya y Máxima Mamani de Callizaya interrumpirían la prescripción.
+
+Los recurrentes en representación de su poderconferente interponen recurso de casación en el fondo y la forma en aplicación de los arts. 253 inc. 1 y 3 y 254 inc. 4, 6, y 7 del Código de Procedimiento Civil solicitando que el Tribunal Supremo case la Sentencia Nº 60/2012 y la Resolución 256/2013 por violación, interpretación errónea y aplicación indebida de la ley, por haber incurrido en error de hecho y de derecho.
+
+CONSIDERANDO III: FUNDAMENTOS DE LA RESOLUCIÓN:
+
+Entendiendo que la recurrente plantea el recurso de casación en la forma y en el fondo, es preciso señalar que en el contenido extenso y confuso del mismo no se hace una diferenciación de los agravios por los que recurre en la forma, de los agravios por los que recurre en el fondo, sin embargo de la lectura del recurso y de la interpretación de los agravios expuestos clasificaremos los fundamentos de forma, de los de fondo; por lo que nos referiremos de principio en lo que corresponde a la forma e indicaremos que:
+
+En la Forma.-
+
+La recurrente acusa que existiría denegación o retardación de justicia y perdida de competencia del A quo y que este extremo estaría demostrado por lo memoriales que habrían presentado, y que no habría pronunciamiento del Ad quem al respecto; a esto se debe señalar que de la revisión de actuados se tiene que a fs. 338 se declara Autos para Sentencia en fecha 19 de Julio de 2012, a fs. 342 en fecha 03 de agosto de 2012 se decreta la suspensión de plazo para emitir Sentencia debido a una recusación planteada por la demandante, fecha hasta la que habrían transcurrido 15 de los 40 días del plazo, a fs. 370 vlta., en fecha 01 de noviembre de 2012 una vez resuelta la recusación el expediente reingresa a despacho y corre nuevamente plazo, y de fs. 372 a 377 se tiene la Sentencia Nº 60/2012 de 19 de noviembre de 2012 emitida a los 34 días del decreto de Autos para Sentencia, por lo que del cómputo realizado se tiene que la misma salió dentro el plazo de cuarenta días para dictar Sentencia previsto por el art. 204 del Código de Procedimiento Civil, sin embargo, ante la acusación efectuada de que esta no habría salido en fecha 19 de noviembre de 2012, no se observa que al vencimiento del término para dictar Sentencia (25 de noviembre de 2012) la parte haya presentado reclamo por la retardación, ni solicitud al Juez para que reconozca su pérdida de competencia y remita el proceso al que correspondiera por ley, sin embargo la parte ahora recurrente después de presentado a fs. 378 en fecha 25 de enero de 2013 un memorial donde solicita una conminatoria a la otra parte, presentó recién en fecha 19 de abril de 2013 en su memorial de fs. 379 y vlta., donde denuncia de perdida de competencia pidiendo al Juez de la causa se separe del proceso, petición por demás extemporánea en relación al término del plazo previsto para dictar Sentencia y por el contrario la demandante al verse afectada con ese pronunciamiento recién reclamó sobre la perdida de competencia cuatro meses y diecinueve días después de vencido el plazo para dictar Sentencia, por lo que se determina que la Sentencia fue emitida dentro el plazo establecido por el art. 204 del Código de Procedimiento Civil, razonamiento que es apoyado en lo que ya estableció este Supremo Tribunal en el Auto Supremo Nº 336/2013 que hace mención de la Interpretación del art. 208 del Código de Procedimiento Civil, “…De tal forma que la pérdida de competencia la que alude la norma opera si en el momento del vencimiento del plazo legal las partes o el Juez - de oficio- advierten y reclaman ese aspecto y como consecuencia de ello el proceso se remite al Juez suplente para que éste emita la correspondiente Sentencia, sin embargo cuando ninguna de las partes advierte ni reclama por el incumplimiento del plazo para dictar Sentencia y consienten en que ésta sea emitida –fuera del plazo- por el Juez titular, no resulta moral ni legal que, ante la eventualidad de serles desfavorable la Sentencia, pretendan recién activar el reclamo en apelación o en casación procurando se aplique la sanción de nulidad de la Sentencia que en el supuesto caso de haberles sido favorable no hubiera sido atacada en su validez por el incumplimiento del plazo para su emisión…”.
+
+También acusan que tanto el A quo como el Ad quem no se habrían pronunciado sobre la denuncia que hicieron sobre el hecho de que una de las codemandadas, Máxima Mamani de Callizaya había fallecido; a esto se debe señalar que la recurrente tiene activada la vía de impugnación para precautelar sus derechos, empero no para denunciar vulneraciones a nombre de otros que constituyen parte en el proceso, consiguientemente la recurrente no podía reclamar la presunta notificación a los herederos de la supuesta difunta Máxima Mamani de Callisaya, y menos activar como medio de reclamo el hecho de que la demandada habría fallecido y más aún si como se dispone en el decreto de 28 de enero de 2013 de fs. 378 Vlta., la misma no ha probado tal denuncia, entendiendo que este reclamo se activa por un damnificado en este caso fuera el esposo y codemandado Esteban Callizaya Ticona de la supuesta difunta, en consecuencia no se advierte que la recurrente se ha situado en estado de indefensión ante este hecho.
+
+Por las razones expuestas, éste Tribunal concluye que son infundados lo agravios de forma deducidos por la parte recurrente.
+
+En el Fondo.-
+
+En el fondo, la recurrente reclama que nada se dice de la prueba de cargo cursante de fs. 5 a 11 que demostraría y comprobaría los flagrantes vicios de nulidad y la falsedad de la Escritura Pública 06/1999, ya que el hecho de consignar la suma de $us 3.000.- en la minuta como precio de venta y consignar la suma de Bs. 3.000.- en el comprobante de pago de impuestos, y la falta de firma de testigos a ruego y considerar que la minuta a tiempo de suscribirla sería un documento privado, serían extremos que viciarían la falta de forma de los contratos, y que estos serían motivos suficientes para declarar la nulidad; a esto se debe señalar que de la revisión de obrados se evidencia que la Sentencia Nº 60/2012 en el considerando III, en el primer y segundo punto el Juez A quo hace una valoración con respecto a la falta de los testigos a ruego a que hace mención la recurrente, transcribiendo jurisprudencia del Tribunal Supremo de Justicia dice con respecto a la minuta de la cual se demanda la nulidad que “ … no tiene calidad de documento privado, sino de un simple proyecto de escritura pública por tanto no le es aplicable lo previsto en el art. 1299 del Código Civil…”, fundamentando además que con respecto a la diferencia en el monto de dinero de la minuta y el comprobante de pago de impuesto “… se ha establecido que la minuta de 16 de enero de 1999 no es nula por ende al ser la base de la escritura pública 06/99, esta tampoco está viciada de nulidad mucho más si se toma en cuenta que al ser un documento público esta ha sido faccionada con las formalidades previstas en el art. 1259 del Código Civil…”, fundamento confirmado en el Auto de Vista recurrido en el Considerando III en los incisos a), b), y c), por lo que no es evidente que los jueces de instancia no se hayan pronunciado con respecto a la prueba de fs. 5 a 11.
+
+Al margen de lo expuesto, resulta conveniente realizar las siguientes puntualizaciones con respecto al contrato de compra venta, con la finalidad de lograr una mejor comprensión de lo antes señalado, por consiguiente se entiende que el contrato de compra venta es un contrato consensual, que para su nacimiento basta que ocurra el acuerdo de las voluntades, sin importar si éste se expresa en forma verbal o escrita en documento público o privado, no está sujeto a formalidades, como también señala el Tratadista Gonzalo Castellanos Trigo “No es formal o tiene forma Libre, porque la ley no impone como regla general, una solemnidad para su existencia”, en este entendido si bien es evidente que la jurisprudencia ha establecido que la minuta es un borrador que se pasa al Notario de Fe Pública a fin de que éste, sobre la base de aquella, extienda la correspondiente Escritura Pública, no es menos evidente que esa consideración reviste importancia únicamente respecto de aquellos contratos que deben celebrase mediante documento público tal cual dispone el art. 491 del Código Civil, por otra parte el contrato de compra venta al ser un contrato consensual que le da la característica de no requerir de formalidades para su perfeccionamiento, es decir que no reviste mayor trascendencia si éste se materializó en una minuta o no, debiendo entenderse esta como una constancia documental del consentimiento expresado por las partes, por lo que la solemnidad de transcribirla en una escritura pública es simplemente un requisito para su inscripción en el registro Derechos Reales, lo que no significa que no surta efectos en cuanto a lo consensuado por las partes contratantes, razonamiento orientado en lo establecido por la Corte Suprema de Justicia que en el Auto Supremo Nº 64/2011 que dice “ Es habitual, en nuestra práctica jurídica, que muchos de los contratos consensuales se redacte o documente a través de una minuta, dejando así la constancia escrita respecto del contrato celebrado entre partes y del consentimiento expresado por ellas, sin que ello suponga la infracción de ninguna norma legal, ni motive su invalidez por la nulidad o la anulabilidad, pues, si un contrato consensual, como es la compraventa, puede celebrase incluso en forma verbal, no existe ningún óbice legal para que el acuerdo de partes y el consentimiento de ellas respecto a ese contrato se lo documente a través de ese medio, sin que ello suponga causal de nulidad ni anulabilidad del contrato”, por lo que la parte recurrente si bien busca la nulidad del documento, esta no ataca como tal al contrato de compra venta consensuado entre partes, ya que tampoco se habría probado la falsedad del documento demandado.
+
+Respecto a que no se habría valorado la prueba documental de fs. 76 a 124, que demostraría como los demandados han tenido que seguir una acción de Usucapión Quinquenal en el mes de abril del año 2004, al igual no se consideró la prueba documental de fs. 175 a 192, que demostraría que la demandante Francisca Mendoza Vda. de Quisbert ha estado ejerciendo su derecho de propiedad como es el caso de la acción penal interpuesta contra su vecino del lado del inmueble Leocadio Martínez Rondones en febrero de 1998, ambas situaciones según la recurrente interrumpirían el termino de prescripción de la usucapión decenal demandada por Esteban Callizaya Ticona y Máxima Mamani de Callizaya, situación que orienta al siguiente razonamiento:
+
+Según Arturo Alessandri la prescripción adquisitiva, “supone la posesión prolongada de la cosa por todo el tiempo señalado por la ley y la inacción del propietario, su no reclamación oportuna.”, si uno de estos elementos llega a faltar, la prescripción se interrumpe: si se pierde la posesión de la cosa, la interrupción es natural; si cesa la inactividad del dueño, si éste reclama judicialmente su derecho, la interrupción es civil, por lo que en el caso en análisis es necesario establecer si el proceso de usucapión quinquenal inicialmente intentado por Esteban Callizaya Ticona y Máxima Mamani de Callizaya contra la ahora recurrente y la acción penal por daños a la propiedad interpuesta por la recurrente contra un vecino, resultó eficaz para interrumpir la prescripción argüida por la ahora recurrente, precisado lo anterior diremos que la jurisprudencia establecida por este Supremo Tribunal en el Auto Supremo 257/2013 señala que la interrupción de la prescripción de divide en dos tipos:
+
+“La interrupción natural de la prescripción, tiene sustento en la pérdida de la posesión y en los casos en que dicha pérdida genera efectos interruptivos de la prescripción, pues, no toda pérdida o interrupción de la posesión conlleva necesariamente la interrupción de la prescripción, así por ejemplo el caso del poseedor privado de la posesión que dentro del término de un año propone demanda para recuperar la posesión y esta es recuperada como consecuencia de aquella, en cuyo caso, según prevé el art. 137 parágrafo II del Código Civil, la interrupción de la prescripción se tendrá por no ocurrida, aunque materialmente hubiera ocurrido la pérdida de la posesión.
+
+La interrupción Civil de la prescripción, no está ligada a la pérdida o interrupción material de la posesión, sino más bien a la actividad del que se pretende verdadero dueño de la cosa, que sale de su pasividad y expresa, ante el poseedor y por medios legales, su inequívoca intención de no abandonar el derecho de propiedad que afirma tener”. En ese marco, de la revisión de los antecedentes del proceso de Usucapión quinquenal iniciado por los demandados contra la demandante Francisca Mendoza Vda. de Quisbert, no es evidente que esta haya contestado a la misma, y menos haber reconvenido o presentado alguna excepción por el que la recurrente haya reclamado su derecho propietario, limitándose a presentar un incidente de nulidad que en apelación anuló obrados, quedando posteriormente el proceso en inacción por el abandono de las partes, por lo que se hace evidente que no ha operado la Interrupción Civil de la prescripción a la que haría alusión la parte recurrente. En cuanto a la acción penal iniciada por Francisca Mendoza Vda. de Quisbert, esta es interpuesta contra otra persona Locadio Martínez, por lo que no ataca a la posesión de Esteban Callizaya Ticona y Máxima Mamani de Callizaya, por cuanto tampoco opera la interrupción de la prescripción.
+
+Por lo anterior manifestado, corresponde a este Tribunal resolver conforme señala los arts. 271 núm., 2) y 273 del Código de Procedimiento Civil.
+
+POR TANTO: La Sala Civil del Tribunal Supremo de Justicia del Estado Plurinacional de Bolivia, con la facultad conferida por el art. 42 parágrafo I núm. 1) de la Ley del Órgano Judicial de 24 de junio de 2010, en aplicación de los arts. 271 núm. 2) y 273 del Código de Procedimiento Civil, declara INFUNDADOS los recursos de casación en la forma y en el fondo interpuestos por Víctor Mendoza Mengoa y Jorge Lima Gutiérrez en representación de su mandante Francisca Mendoza Vda. de Quisbert, cursante de fs. 413 a 420, contra el Auto de Vista Nº 256/2013 de 07 de octubre 2013. Sin costas por no existir respuesta.
+
+Regístrese, comuníquese y devuélvase.
+
+Relatora: Mgda. Rita Susana Nava Durán.
+
+Fdo. Mgdo. Rómulo Calle Mamani.
+
+Fdo. Mgda. Rita Susana Nava Durán.
+
+Ante mí Fdo. Dr. Patricia Ríos Tito
+
+Registrado en el Libro de Tomas de Razón: Segundo
