@@ -1,0 +1,127 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-04-30
+number: "Auto Supremo 71/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/social/social-I/2014/as201431071b.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Social I"
+expediente: "550/2013-S"
+relator: "Dr. Antonio Guido Campero Segovia"
+distrito: "Cochabamba"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Social I, Auto Supremo 71/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+SALA SOCIAL Y ADMINISTRATIVA PRIMERA
+
+Auto Supremo Nº 071
+
+Sucre, 30 de abril de 2014
+
+Expediente: 550/2013-S
+
+Demandante: Gregorio Linares Pacheco
+
+Demandada: Aserradero “INMABU”
+
+Distrito : Cochabamba
+
+Magistrado Relator: Dr. Antonio Guido Campero Segovia
+
+=====================================================================
+
+VISTOS: El recurso de casación en el fondo de fs. 113 a 115 interpuesto por María Yerka Bustamante Carrillo en su calidad de propietaria de Aserradero “INMABU”; y el recurso de casación en el fondo de fs. 119 a 122 interpuesto por Gregorio Linares Pacheco, ambos contra el Auto de Vista Nº 010/2013 de 16 de enero (fs. 107 a 109 vta.) pronunciado por la Sala Social y Administrativa del Tribunal Departamental de Justicia de Cochabamba; dentro el proceso social seguido por Gregorio Linares Pacheco contra Aserradero “INMABU” por intermedio de su propietaria María Yerka Bustamante Carrillo; las respuestas de fs. 119 a 122 y fs. 125, respectivamente; el Auto a fs. 126, que concedió el recurso; los antecedentes del proceso; y:
+
+CONSIDERANDO I:
+
+I. ANTECEDENTES DEL PROCESO
+
+I.1 Sentencia
+
+Que tramitado el proceso laboral, la Juez de Trabajo y Seguridad Social de la provincia Quillacollo del departamento de Cochabamba, emitió la Sentencia Nº 9/2010 de 20 de octubre, cursante de fs. 83 a 85, por la que declaró probada la demanda cursante de fs. 1 a 2, en cuanto a los conceptos de: indemnización, desahucio, duodécimas de aguinaldo de la gestión 2010, primas de las gestiones 2008 y 2009, bono de antigüedad, y vacación de 1 gestión; y declaró improbada la demanda en lo referente a la fecha de ingreso y vacación de 3 años; ordenando a la parte demandada pagar a favor del demandante, dentro de tercero día de ejecutoriada la Sentencia, bajo conminatoria de Ley, la suma de Bs.17.831,44.-, monto sobre el que en ejecución de sentencia deberá aplicarse lo dispuesto por el art. 9 del Decreto Supremo (DS) Nº 28699 de 1 de mayo de 2006, todo conforme a la liquidación contenida en la misma resolución.
+
+I.2 Auto de Vista
+
+Interpuesto el recurso de apelación por la parte demandada (fs. 87 a 88), mediante Auto de Vista Nº 010/2013 de 16 de enero (fs. 107 a 109 vta.) la Sala Social y Administrativa del Tribunal Departamental de Cochabamba, confirmó en parte la Sentencia de fs. 83 a 85, modificando la liquidación a la suma de Bs.18.102,78.-, empero manteniendo los mismos conceptos. Monto que dispuso se cancele por la demandada a favor del demandante, con la actualización dispuesta por el DS Nº 23381 de 29 de diciembre de 1992, únicamente en lo referente al pago consignado por desahucio e indemnización.
+
+II. Motivos del recurso de casación
+
+Dicha resolución motivó el recurso de casación en el fondo de fs. 113 a 115, así también la casación en el fondo de fs. 119 a 122, interpuesto por ambas partes procesales, que en lo esencial de su contenido, refieren:
+
+II.1 Recurso de casación de la parte demandada (fs. 113 a 115)
+
+Que, el Auto de Vista incurrió en error de derecho, mala valoración y equivocación de la prueba cursante de fs. 68 a 72, consistentes en las planillas visadas por la Jefatura Departamental del Trabajo, recepcionadas por la CNS, así como por las AFP’s, con el sello de la entidad financiera en la que se paga, respaldadas por la prueba literal cursante a fs. 40, por las que se demuestra que el total ganado por el actor en enero es de Bs.961,12.-, febrero 2010 Bs.933,24.-, marzo 2010 Bs.933,24.- y abril de 2010 Bs.979,33.-, resultando un promedio indemnizable de Bs.948,60.-, y que si la última planilla no cuenta con la firma del trabajador, se debe a que fue presentada recién el 31 de mayo de 2010 a las instancias antes referidas, es decir, cuando el trabajador ya se retiró. Por ello, añadió que, el Tribunal ad quem, ha dado mala aplicación al art. 19 de la Ley General del Trabajo (LGT) y DS Nº 1592 de 19 de abril de 1949, bajo el razonamiento que las literales referidas corresponden a los últimos tres meses y coinciden con las planillas de enero a diciembre de 2009 cursantes de fs. 59 a 65, en sentido que revisten entre unos y otros, carácter de regularidad; habiéndose cumplido de tal manera con la inversión de la prueba. En ese mismo sentido, refirió, que se tiene establecido por el memorial de 9 de octubre de 2010 cursante a fs. 51 vta., por el que confesó que se le cancelaban sus salarios todos los meses, habiéndose descontado de ellos los aportes a la AFP. Considera que no debe tergiversarse lo establecido en la planilla de fs. 72, ya que debido a trámites administrativos y exigencias de la CNS, AFP’s y Jefatura Departamental del Trabajo, se debe presentar hasta tres meses más dichas planillas, hasta en tanto se dé baja al trabajador.
+
+Por otra parte, en cuanto al bono de antigüedad señaló que, la resolución recurrida incurrió en error de derecho, mala valoración y equivocación de la prueba cursante de fs. 56 a 65, debido a que por la misma se puede advertir que este concepto se le pagaba todos los meses, conforme se demuestra de la casilla Nº 13, cuyo otorgamiento, constituye un pago doble, incurriendo en mala aplicación del art. 60 del DS Nº 21060 de 29 de agosto de 1985, habiéndose incurrido en la causal de procedencia del art. 253.3) del Código de Procedimiento Civil (CPC).
+
+Por último, en cuanto al pago de la prima refirió que, el fallo recurrido incurrió en error de derecho, mala valoración y equivocación de la prueba cursante a fs. 73 así como la de fs. 79 a 82, por la que se acreditó que la demandada es una persona natural y no así una empresa que genere dividendos accionarios, no correspondiendo la otorgación de este concepto al demandante, cuya disposición importa la vulneración de lo previsto en el DS Nº 23474 de 20 de abril de 1993 y art. 57 de la LGT modificado por el art. 3 de la Ley de 11 de junio de 1947.
+
+II.1.1 Petitorio
+
+Concluyó solicitando que el Tribunal Supremo de Justicia case el Auto de Vista recurrido y como consecuencia de ello “…se disponga el sueldo promedio indemnizable, en lo pago de primas y bono de antigüedad, a favor del demandante” (sic).
+
+II.2 Recurso de casación de la parte actora (fs. 119 a 122)
+
+Expresó que el Auto de Vista recurrido incurrió en violación del art. 9 del DS Nº 28699 de 1 de mayo de 2006, que establece para efectos del mantenimiento del valor correspondiente, el cálculo y la actualización en base a la variación de las UFV’s, así como, pasado el plazo indicado para su pago, la multa del 30% del monto total a cancelarse incluyendo el mantenimiento de valor; disposición complementada por la Resolución Ministerial (RM) Nº 447/2009 de 8 de julio, que dispone la aplicación de ambas medidas para aquellos casos en que ocurra un retiro voluntario.
+
+En ese sentido, refirió que al haberse confirmado como fecha de despido del trabajador el 4 de mayo de 2010, fecha posterior al DS Nº 28699 de 1 de mayo de 2006, sin embargo la parte dispositiva del fallo indica que la actualización de los beneficios sociales debe ser en base al DS Nº 23381 de 29 de diciembre de 1992, disposición última que no puede ser aplicada, al estar derogada por disposición del art. 14.II del primer Decreto Supremo aludido.
+
+II.2.1 Petitorio
+
+Finalizó solicitando al Tribunal Supremo de Justicia, case el Auto de Vista recurrido, determinando en el fondo que los beneficios sociales se actualicen en base a la variación de las UFV’s y la multa del 30% del monto total, incluyendo el mantenimiento de valor, conforme determina el DS Nº 28699 de 1 de mayo de 2006, pidiendo se confirme en lo demás del fallo de segunda instancia.
+
+CONSIDERANDO II:
+
+II. FUNDAMENTOS JURÍDICOS DEL FALLO
+
+Que así formulados los recursos de casación en el fondo por ambas partes procesales, revisados los antecedentes del proceso y las normas aplicables a la materia, se tiene:
+
+II.1. En cuanto al recurso de casación de la parte demandada (fs. 113 a 115)
+
+Que, la primera problemática se encuentra referida al promedio indemnizable, establecido por los Jueces de instancia en la suma de Bs.1.480.-, conclusión que es objetada por la parte demandada, que señala que el Auto de Vista recurrido habría incurrido en error de derecho, mala apreciación y equivocación en la valoración probatoria que cursa de fs. 68 a 72 de obrados, porque a través de ella se demostraría que el promedio indemnizable sería de Bs.948,60.- y no así el monto determinado por los Juzgadores de grado.
+
+Al respecto, el Tribunal de apelación ha determinado, - resolviendo el recurso de apelación formulado por la parte demandada -, que: “en el caso el actor sostuvo que percibía el sueldo semanal de Bs.370.-, alcanzando el promedio mensual de Bs.1.480.-, pretensión que no fue desvirtuado con la documentación que cursa de fs. 68 a 72, toda vez que en las mismas se observan datos diferentes a los sostenidos por la demandada como la observación del tiempo de trabajo, y la cancelación de sueldos por 23 días el mes de mayo, cuando la demandante ya no trabajaba, y el monto consignado no es proporcional a los tres días efectivamente trabajados en el mes, así como el hecho de que el trabajador observó que no se trata de su firma en las planillas presentadas, y la falta de firma en una de ellas, incumpliéndose por lo tanto con la previsión de los arts. 3.h), 66 y 150 del Código Procesal del Trabajo (CPT)”.
+
+Revisada la literal referida por la parte recurrente, consistente en planillas de sueldos correspondiente a los meses de febrero/2010, marzo/2010, abril/2010, mayo/2010 y planilla de incremento salarial a enero, febrero y marzo/2010, se advierte por este Tribunal que, si bien en ellas se demuestra el monto argüido por la parte demandada, empero debe tomarse en cuenta que dichas literales, además de las observaciones efectuadas por el Tribunal de Alzada en el fallo hoy recurrido; la parte actora mediante memorial de fs. 20, además de ofertar testificales de cargo, entre otros, a través del otrosí 1º, bajo la presunción de certidumbre contenida en el art. 160 del CPT, solicitó que la demandada presente: 1. papeletas de pago de los sueldos de los últimos tres meses (febrero, marzo y abril de 2010) debidamente suscritas por el trabajador; 2. Cuadernos desde 25 de agosto de 2005 hasta el 4 de mayo de 2010, donde se registraban los pagos semanales de Bs.370.- cada semana; y 3. Cuadernos desde el 25 de agosto de 2005 hasta el 4 de mayo de 2010, donde se registraban el pago de aguinaldos de cada gestión; petición efectuada en razón a que las planillas de pago de aguinaldo y sueldo mensual registradas para las AFPS, CNS, y otros, tienen montos menores a los que realmente se percibía. Es decir, mucho antes que la parte demandada presentara las planillas hoy referidas, la parte actora advirtió tal proceder, y en defensa solicitó precisamente, en conocimiento de su existencia, la documentación referida (papeletas de pago y 2 cuadernos de registro) y así se ordenó a la demandada mediante auto de fs. 21, no habiendo la parte demandada cumplido tal disposición, aplicándose en consecuencia la invocada presunción de certidumbre.
+
+A lo señalado debe agregarse que, la testifical de cargo cursantes a fs. 26, expresó por conocimiento propio que, el sueldo mensual del actor era semanal de Bs.370.- y mensual de Bs.1.380.- aproximadamente, que si bien por sí sola no forma plena prueba, sí genera presunción al ser hábil el declarante; en cambio, sobre este mismo punto, las atestaciones de descargo cursantes de fs. 79 a 82 vta., como señaló el Juez a quo, en cuanto al punto en controversia, dos de ellas son contradictorias entre sí (Hugo Rocha Mercado y Máximo Saravia Castro) además de ser dependientes de la demandada y respecto a las atestaciones de Víctor Hugo Fuentes Bustamante y Javier Samuel Cáceres Herrera, declararon únicamente de manera coincidente sobre el trabajo normal del actor de lunes a viernes, así como el hecho de que la única propietaria del aserradero es la demandada, puntos que no inciden en el fondo de la problemática ahora analizada; observando así que, aún haberse formulado tacha relativa por la parte demandante sobre dichos testigos, ninguno señala con certeza el sueldo mensual que percibía el actor en la empresa demandada, desconociendo tres de ellos el monto que este percibía como salario mensual y el otro declara con duda al señalar “creo”.
+
+Por lo referido, este Tribunal coincide plenamente con los Jueces de grado respecto a lo determinado con relación al sueldo promedio indemnizable, puesto que la parte demandada no ha desvirtuado con prueba eficaz y suficiente, que el salario verdadero del actor sea el monto señalado por la parte demandada, es decir Bs.948,60.-, conforme era su obligación en aplicación de los arts. 3.h), 66 y 150 del CPT, y si bien las instrumentales referidas en el recurso como erróneamente valoradas, muestran una suma distinta a la determinada por los de instancia, debe considerarse que tales planillas fueron observadas por la parte actora, que advirtiendo de su posible presentación en juicio, solicitando así la presentación de dos cuadernos desde el 25 de agosto de 2005 hasta el 4 de mayo de 2010, el primero en el que se registraban los pagos semanales de Bs.370.- cada semana y el segundo en el que se registraban el pago de aguinaldos de cada gestión, ambos con los montos correctos conforme señaló la parte demandante, empero su no presentación ha generado la presunción de certidumbre en aplicación correcta del art. 160 del CPT, concordante con el art. 157 segunda parte del mismo cuerpo normativo procesal, dado que la testifical de cargo anotada, así como la observación de la parte demandante, generaron la presunción de que el monto real percibido por el actor como sueldo mensual no era el declarado por la parte demandada a través de las planillas referidas de fs. 68 a 72 de obrados.
+
+Para finalizar este punto, se debe anotar que la valoración de la prueba no debe limitarse sólo a una parte de ella, sino que ésta debe obedecer a una ponderación integral de las mismas, de modo que permita al juzgador formar pleno convencimiento respecto a una determinada realidad fáctica, inspirándose en los principios científicos que informan la sana crítica de la prueba y atendiendo a las circunstancias relevantes del pleito y a la conducta procesal observada por las partes, en ese sentido se tiene normado en materia social a través de los arts. 3.j), 158, 197 al 200, todos del CPT., debiendo al respecto los juzgadores buscar - en lo posible - la verdad material de los hechos, verificando los hechos que sirven de motivo para sus decisiones, al constituir la verdad material un principio esencial que sustenta a la jurisdicción ordinaria, conforme se tiene establecido en los arts. 180.I de la Constitución Política del Estado (CPE) y 30.11 de la Ley del Órgano Judicial (LOJ).
+
+En esa línea también, es elemental referirse a lo dispuesto por el art. 48 de la CPE, cuando en su contenido establece: I. El carácter imperativo del cumplimiento de las disposiciones sociales y laborales, que precautela adecuadamente los derechos de la parte más débil en la relación obrero-patronal, estableciendo de esa manera, el parágrafo II, el principio de protección de las y los trabajadores, al ser la "principal fuerza productiva de la sociedad"; así, las actuaciones de interpretación y aplicación de las normas laborales, se rigen por los principios de continuidad y estabilidad laboral, no discriminación, inversión de la prueba a favor de la o el trabajador, como sustentan las corrientes avanzadas del Derecho del Trabajo contemporáneo; señalando también la irrenunciabilidad de los derechos y beneficios, conforme el parágrafo III; para concluir cerrando cualquier posibilidad de eludir su cumplimiento por la parte empleadora, se establece la imprescriptibilidad de los derechos y beneficios sociales, conforme lo señalado por el parágrafo IV de la Ley de Leyes.
+
+Por otra parte, en cuanto al bono de antigüedad que fue concedido por los Jueces de instancia a favor del demandante, corresponde señalar que, en igual razonamiento al desarrollado para el sueldo promedio indemnizable, la prueba referida por la parte recurrente y cursante de fs. 56 a 65, - por la cual según la parte demandada, se acreditaría su cancelación -, tampoco demuestran su pago, debido a que las planillas de pago correspondientes de marzo/2009 a diciembre/2009, arrojan como total ganado en forma mensual un monto inferior al señalado por la parte actora y la determinada para el sueldo promedio indemnizable, no siendo razonable pretender dar por probado el pago de éste concepto que aparentemente se demostraría de las planillas referidas, cuando ha quedado establecido un monto promedio indemnizable mayor al señalado en las mismas, correspondiendo en consecuencia ratificar lo dispuesto por los Jueces de fondo respecto a este concepto, en correcta aplicación de los arts. 60 del DS Nº 21060 de 29 de agosto de 1985 y 13 del DS Nº 21137 de 30 de noviembre de 1985.
+
+Finalmente, en cuanto al pago de la prima dispuesta en las dos instancias de conocimiento, cuya determinación es cuestionada por la parte cuyo recurso se analiza, bajo el razonamiento que al haberse demostrado que la demandada es una persona natural conforme la instrumental de fs. 73 y 79 a 82 y no así una empresa que genere dividendos accionarios, afirmando por ello que, no correspondería su pago.
+
+Al respecto, debe considerarse que el hecho de encontrarse registrada la empleadora como persona natural en el SIN, conforme lo ha demostrado por la prueba cursante a fs. 73, no significa que ésta se encuentre liberada del pago de las primas al finalizar el año, puesto que es plenamente posible que en la actividad comercial que se desarrolla, obtenga utilidades al finalizar el año; en ese sentido, el Código de Comercio es claro al respecto, cuando señala que son obligaciones de todo comerciante, entre otras, llevar una contabilidad adecuada a la naturaleza, importancia y organización de los negocios de la empresa, en la forma señalada por Ley, además de conservar sus libros, documentos y demás papeles relacionados con sus negocios por el tiempo que señala la Ley (arts. 25 y 36); así, al estar obligada la empresa demandada como contribuyente al pago del Impuesto a las Utilidades de las Empresas, que es un impuesto anual, a los efectos de éste impuesto, conforme su naturaleza está obligado a llevar registros contables, en otras palabras, es su deber presentar Estados Financieros (Balance General) al final de la gestión, conforme corresponde también hacerlo por cualquier otro contribuyente que desarrolle actividad comercial, sea este un Café Internet, una Fábrica de Calzados, una Importadora de Partes de Computadora, un Restaurante, etc., máxime si en el caso de examen, conforme la misma prueba referida en el recurso (fs. 73), la empresa demandada se encuentra catalogada como “Empresa Industrial”.
+
+En tal sentido, era obligación de la parte demandada, presentar el balance general de ganancias y pérdidas, efectuado por un profesional o consultora legalmente inscrita y autorizada a dicho efecto, en cumplimiento del art. 50 del Decreto Reglamentario de la Ley General del Trabajo (DRLGT), único documento que cuenta con la eficacia suficiente para desvirtuar el pago de las primas a favor de los trabajadores, cuyo incumplimiento en el caso de autos, hace correcta la resolución de los Jueces de primera y segunda instancia, en aplicación del art. 57 de la LGT y 48 y sgts. del DRLGT, no siendo en consecuencia evidente su vulneración como erróneamente afirma la parte recurrente. En cuanto a la cita del DS Nº 23474 de 20 de abril de 1993, señalado como vulnerado, éste nada tiene que ver con el pago de las primas al estar referido a la ampliación de la base de cálculo del bono de antigüedad establecido por el DS Nº 23113 de 10 de abril de 1992, por lo tanto no puede considerarse vulnerado, en el entendido que el punto recurrido refiere al pago de las primas.
+
+Por lo relacionado, se concluye que el Tribunal de segunda instancia ha obrado conforme a Ley, no siendo evidente la vulneración de la normativa denunciada por la parte recurrente, por lo tanto, corresponde resolver el recurso conforme la previsión de los arts. 271.2) y 273 del CPC, aplicables al caso de autos por mandato de la norma remisiva contenida en el art. 252 del CPT.
+
+II.2. En cuanto al recurso de casación de la parte demandante (fs. 119 a 122)
+
+La controversia es única y se circunscribe al factor de actualización y reajuste sobre los beneficios sociales, usando como indicador el índice de precios al consumidor (IPC), elaborado y actualizado por el INE, dispuesto por el Tribunal de Alzada; medida que es discutida por la parte actora, indicando que el dicho fallo incurrió en violación del art. 9 del DS Nº 28699 de 1 de mayo de 2006, que establece, para efectos del mantenimiento del valor correspondiente, el cálculo y la actualización en base a la variación de las UFV’s, así como, pasado el plazo indicado para su pago, la multa del 30% del monto total a cancelarse incluyendo el mantenimiento de valor.
+
+Revisada la resolución de la que se recurre, se advierte que el Tribunal de apelación, sin ningún fundamento desarrollado al respecto, estableció en la parte decisoria de su fallo, que el monto indicado a pagar, deberá ser “con la actualización dispuesta por el DS Nº 23381 de 29 de diciembre de 1992, únicamente en lo referente al pago consignado por desahucio e indemnización o sea Bs.4.440.- y Bs.6.672,33.- respectivamente”; disposición que se traduce en ilegal debido a que el Decreto Supremo referido se encuentra tácitamente derogado por el art. 14.II del DS Nº 28699 de 1 de mayo de 2006, y se traduce también en ultra petita, en razón de no haber sido recurrido en apelación por la parte demandada conforme se advierte del memorial de fs. 87 a 88 vta. de obrados, por lo que no podía ser modificado en apelación, al haberse resuelto correctamente mediante la Sentencia de fs. 83 a 85, que al monto total de la liquidación señalada en la misma, en ejecución de sentencia, deba aplicarse lo dispuesto por el art. 9 del DS Nº 28699, es decir, el cálculo y la actualización en base a la variación de las UFV’s, así como, la multa del 30% del monto total a cancelarse incluyendo el mantenimiento de valor. Todo ello tomando en cuenta que, la conclusión de la relación laboral ocurrió el 4 de mayo de 2010, y la propia conclusión arribada por el Tribunal de Alzada, de que la conclusión de la relación laboral fue por despido intempestivo, conforme se tiene del segundo considerando punto 1) del fallo recurrido.
+
+Por lo expuesto, advertido que el Tribunal de Alzada, para el punto recurrido, obró sin apego a la norma laboral, en violación del art. 9 del DS Nº 28699 de 1 de mayo de 2006, corresponde resolver el recurso en el marco de las disposiciones legales contenidas en los arts. 271.4) y 274.II del CPC, aplicables por la norma remisiva contenida en el art. 252 del CPT.
+
+POR TANTO: La Sala Social y Administrativa Primera del Tribunal Supremo de Justicia, con la atribución contenida en los arts. 184.1 de la CPE y 42.I.1 de la LOJ, declara INFUNDADO el recurso de casación en el fondo de fs. 113 a 115 interpuesto por María Yerka Bustamante Carrillo en su calidad de propietaria de Aserradero “INMABU”. Sin costas por ser ambas partes recurrentes. Y en cuanto al recurso de casación en el fondo de fs. 119 a 122 interpuesto por Gregorio Linares Pacheco, CASA EN PARTE el Auto de Vista Nº 010/2013 de 16 de enero (fs. 107 a 109 vta.), modificando en el mismo lo resuelto con relación al factor de actualización y reajuste sobre los beneficios sociales en base al IPC; disponiéndose por este Tribunal que, en ejecución de sentencia, se aplique lo dispuesto por el art. 9 del DS Nº 28699, es decir, el cálculo y la actualización en base a la variación de las UFV’s, así como, la multa del 30% del monto total a cancelarse incluyendo el mantenimiento de valor, conservando en lo demás firme y subsistente el Auto de Vista recurrido, cursante de fs. 107 a 109 vta. del cuaderno procesal. Al no ser excusable el error cometido, se condena en responsabilidad de multa de Bs.200.- (Doscientos 00/100 Bolivianos) a cada uno de los vocales que suscribieron el Auto de Vista recurrido, instando a los mismos tomar mayor cuidado respecto a la normativa a aplicarse en sus fallos, así como limitar su resolución sólo a los puntos recurridos en apelación, conforme la normativa legal vigente.
+
+En cumplimiento del art. 41 de la LOJ y lo establecido en la Sentencia Constitucional Plurinacional Nº 2537/2012 de 14 de septiembre, no se convoca a un tercer Magistrado para resolución.
+
+Regístrese, notifíquese y devuélvase.
+
+Firmado: Dr. Pastor Segundo Mamani Villca
+
+Dr. Antonio Guido Campero Segovia
+
+Ante mí: Dra. Janeth Ontiveros Alvarado
+
+Secretaria de la Sala Social Administrativa Primera
