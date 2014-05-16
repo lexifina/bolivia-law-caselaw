@@ -1,0 +1,89 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-05-16
+number: "Auto Supremo 228/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/civil/civil-I/2014/as201421228.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Civil I"
+expediente: "CB-24-14-S"
+proceso: "Nulidad de letra de cambio y pago documentado de obligación"
+distrito: "Cochabamba"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Civil I, Auto Supremo 228/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+S A L A C I V I L
+
+Auto Supremo: 228/2014.
+
+Sucre: 16 de mayo 2014.
+
+Expediente: CB-24-14-S.
+
+Partes: Lucio Villagra Uriona. c/ Santiago Arispe Rojas y Delfín Baldelomar.
+
+Proceso: Nulidad de letra de cambio y pago documentado de obligación.
+
+Distrito: Cochabamba.
+
+VISTOS: El recurso de casación en la forma cursante de fs. 470 a 472 y vlta., interpuesto por Santiago Arispe Rojas, contra el Auto de Vista de fecha 07 de enero de 2014, cursante de fs. 466 a 468, emitido por la Sala Civil Segunda del Tribunal Departamental de Justicia de Cochabamba, en el proceso ordinario sobre nulidad de letra de cambio y pago documentado de obligación seguido por Lucio Villagra Urionacontra el recurrente y otro; la respuestas de fs. 477 y vlta.; el Auto de concesión de fs. 478 vlta.; los antecedentes del proceso, y:
+
+CONSIDERANDO I:
+
+ANTECEDENTES DEL PROCESO:
+
+El Juez de Partido Sexto en lo Civil y Comercial de la ciudad de Cochabamba, el 17 de junio de 2013, pronunció la Sentencia Nº 6, cursante de fs. 438 a 442, declarando IMPROBADA la demanda de fs. 6 a 7, PROBADAS las excepciones perentorias de falsedad, ilegalidad e improcedencia opuestas contra la demanda principal e IMPROBADA la acción reconvencional de fs. 61 a 65 de obrados.
+
+Contra esa Sentencia el demandado interpuso recurso de apelación, en cuyo mérito la Sala Civil Segunda del Tribunal Departamental de Justicia de Cochabamba, el 07 de enero de 2014, emitió el Auto de Vista cursante de fs. 466 a 468, anulando obrados hasta fs. 82 inclusive, ordenando que el Juez A quo emita un nuevo Auto de relación procesal, tomando en cuenta los fundamentos del fallo emitido, referidos al hecho de que el escrito de contestación a la demanda, en el que también se opusieron las excepciones perentorias y se formuló acción reconvencional, hubiera sido presentado fuera del plazo establecido por el art. 345 del Procedimiento Civil y al haber el Aquo admitido tanto la respuesta así como las excepciones y reconvención e incluirlas en el Auto de relación procesal como puntos de hecho a probar y haberse referido en la Sentencia, hecho que resultaría atentatorio al principio procesal del debido proceso, por lo que correspondería regularizar el procedimiento en previsión de lo dispuesto por el art. 17 de la Ley 025 y 237-I núm. 4) del Procedimiento Civil.
+
+Contra esa Resolución de segunda instancia, Santiago Arispe Rojas, interpuso recurso de casación en la forma.
+
+CONSIDERANDO II:
+
+DE LOS HECHOS QUE MOTIVAN LA IMPUGNACIÓN:
+
+Santiago Arispe Rojas, acusó que el Auto de Vista recurrido anuló obrados hasta fs. 68, violando el art. 236 del Código de Procedimiento Civil porque sin circunscribirse a los puntos resueltos por el inferior y los que han sido objeto de apelación, procedió de oficio a una anulación de obrados, observando oficiosamente defectos que no han sido observados por el demandante y que no afectan al orden público, incumpliendo con el principio de pertinencia consagrado en la norma procesal, que es de cumplimiento obligatorio, aplicando incorrectamente los arts. 3, 87 y 237 del Código de Procedimiento Civil, incurriendo en causal de nulidad referida por el art. 275 en relación a los numerales 4) y 7) del art. 254 de Procedimiento Civil, porque no está permitido al Tribunal de Alzada pronunciarse de oficio sobre medios de defensa no opuestos, bajo pena de incurrir en un fallo ultrapetita al pronunciarse sobre un hecho precluido, lo que conllevaría la violación de los arts. 251-I, 254-7) del Código de Procedimiento Civil, y 17-III de la Ley del Órgano Judicial. Por otro lado señaló que si bien el Tribunal de apelación tiene atribuciones para disponer la anulación de obrados cuando constata que se han violado las formas esenciales del proceso, no es menos cierto que esa facultad no puede ser ejercida cuando como en Autos, la contestación y reconvención han sido presentadas fuera de plazo y la misma ha sido admitida por el Juez y por la parte contraria, que nunca ha observado ni reclamado nada sobre esta irregularidad, y más bien la convalidó al haber contestado y opuesto excepciones a la acción reconvencional siguiendo luego el proceso con sus diferentes etapas hasta que se dictó la Sentencia, donde tampoco se hace mención a esta supuesta irregularidad en la expresión de agravios de la apelación, por lo que toda observación hubiera precluido.
+
+Señala asimismo que el art. 1514 del Código Civil, determina que si las partes no ejercitan la facultad de observar los vicios e irregularidades procesales dentro de los plazos y etapas del proceso, por inercia de los mismos se cierra la etapa y no se puede retroceder a una fase precluida, por lo que el Tribunal, de oficio, no puede anular de obrados si el demandante convalidó esos actos que no afectan al orden público, el desarrollo del proceso y al resultado del mismo, además que la demanda, contestación y reconvención pertenecen al derecho privado y no afectan al orden público, acusando la violación de los arts. 237 inc.4), 3, 8, 252, 236, 254inc.4) del Código de Procedimiento Civil y arts. 15 y 16 de la Ley del Órgano Judicial y 1540 del Código Civil.
+
+Por las razones expuestas solicitó se anule el Auto de Vista de 07 de enero de 2013 y se confirme la Sentencia.
+
+CONSIDERANDO III:
+
+FUNDAMENTOS DE LA RESOLUCIÓN:
+
+Interpuesto el recurso de casación, corresponde inicialmente realizar algunas consideraciones generales referidas al proceso, denominado así el conjunto sistemático de actos jurídicos procesales desarrollados en procura de arribar a la resolución del conflicto planteado por las partes, estructurado en etapas y fases con la finalidad de otorgar a los litigantes las garantías de igual y defensa, establecidas en la Constitución Política del Estado, proceso que sin embargo puede en su tramitación, resultar vulnerable a la realización u omisión de actos que pudieren afectar su avance con la normalidad que se debe y que en algunos casos estas situaciones obsten con la finalidad primaria del proceso jurisdiccional que en definitiva consiste en la emisión de un fallo que resuelva el conflicto planteado.
+
+En ese entendido, la doctrina y la jurisprudencia a partir de la nueva concepción constitucional del proceso jurisdiccional y concretamente de las nulidades procesales, han superado aquella concepción que consideraba a la nulidad como la solución y enmienda procesal aplicable a aquellas situaciones que se consideraba estaban alejadas de las formas procesales previstas por ley; conforme previenen los arts. 16 y 17 de la Ley del Órgano Judicial, que conciben al proceso no como un fin en sí mismo sino como el medio a través del cual se efectivizan los derechos reconocidos en las normas que forman parte del bloque de constitucionalidad, bajo una nueva concepción en la cual lo trascendental de la norma es la seguridad de que el proceso se desarrollará en idéntica correspondencia para las partes que podrán resguardar y hacer valer sus pretensiones en el marco del debido proceso, superando el exacerbado formalismo que encontraba en la nulidad el remedio a cualquier vicio procedimental , aun cuando el mismo resultare intrascendente para el resultado del proceso o cuando las partes lo hubieren convalidado con sus mismas actuaciones precisamente porque el mismo no causaba afectación ninguna a su derecho a la defensa.
+
+Lo importante hoy, es constatar si el vicio existente ha transgredido efectivamente las garantías del debido proceso con incidencia en la igualdad y el derecho a la defensa de las partes, pues la simple existencia de algún vicio procesal no es suficiente para declarar la nulidad y retrotraer el proceso a etapas anteriores y que han precluido
+
+En ese entendido, resulta trascendental que la autoridad jurisdiccional tome en cuenta los nuevos principios que rigen a las nulidades procesales a tiempo de considerar la aplicación de esta extrema medida, a la que debe recurrirse solo en aquellos casos en los que no existe otra alternativa y cuando está afectado el derecho a la defensa o la igualdad de las partes, siempre en resguardo del debido proceso, o cuando en ese marco, la nulidad decretada va a incidir radicalmente en el destino del proceso, señala el tratadista Hugo Alsina: “Donde hay indefensión hay nulidad; si no hay indefensión no hay nulidad”,considerando asimismo, los principios que rigen las nulidades procesales como el de especificidad que señala que no existe nulidad si la misma no está prevista expresamente en el ordenamiento jurídico; asimismo el principio de trascendencia por el cual se establece que no hay nulidad sin perjuicio y la sola existencia de un vicio no es razón suficiente para que el juez declare la nulidad de un acto procesal, requiriéndose además, que ese vicio sea determinante para cambiar el resultado del proceso o para reparar el estado de indefensión de la parte afectada, en consecuencia, la nulidad solo es procedente cuando la infracción da origen a un daño que no puede ser reparado si no es por esta vía excepcional.
+
+De la misma manera, resulta trascendental considerar el principio de la finalidad del acto procesal, dirigido al análisis que debe hacerse del agravio acusado y si éste, determina necesariamente la invalidación de un acto, o si aun cuando resulta existente el vicio, el mismo no ha sido óbice para el cumplimiento de la finalidad que se perseguía con el acto procesal viciado, en cuyo caso no debe declararse la nulidad.
+
+Por su parte, el principio de convalidación resulta aplicable, cuando las partes intervinientes en el proceso aun ante la oportunidad para observar el vicio y pedir su reparación en tiempo oportuno, han realizado actuaciones posteriores al acto irregular sin observar el acto viciado ni pedir la nulidad del mismo, convalidándolo con sus propios actos, lo que implica que su derecho a reclamar la precluido y no podrá a futuro reclamar por ese aspecto.
+
+El principio de conservación, es otro de los basamentos de las nulidades que debe considerarse a tiempo de optar por la nulidad procesal, toda vez que la misma implica siempre un retroceso y la dilación del trámite en perjuicio de las partes y del propio sistema judicial, esto, en el entendido de que el proceso está constituido por distintas etapas o fases que se ejecutan en un orden determinado y cada etapa precluye al avenimiento de la siguiente, de manera que los actos procesales que se hubieran cumplido quedan firmes y no pueden retrotraerse, en ese marco, la nulidad procesal es sin duda la última opción por la que debe optar el Juez, excepcionalmente, pues la regla es mas bien, la conservación de los actos procesales, principios que deben ser considerados no solo por las partes, sino fundamentalmente por la autoridad jurisdiccional.
+
+En ese entendido y si bien el recurso que se analiza inicialmente anuncia recurso de casación en el fondo y en la forma, de su tenor se establece con certeza que los agravios acusados están dirigidos a reclamar la violación en que hubiera incurrido el Ad quem al anular obrados hasta el Auto de relación procesal porque el memorial de contestación y reconvención hubiera sido presentado fuera del plazo establecido por el art. 345 del Código de Procedimiento Civil, considerados tanto en el Auto de relación procesal como en la Sentencia, vicios que según refiere el hoy recurrente no han sido observados por el actor que ha contestado a la acción reconvencional ni en la apelación deducida por el demandante; señalando además que el vicio ha sido convalidado por las actuaciones de las partes y ha precluido el derecho a reclamar; señala asimismo que el Tribunal ha emitido un fallo ultrapetita porque ha anulado obrados de oficio, sin que la parte apelante hubiera acusado este agravio, por lo que habría violado los arts. 237 inc.4), 3, 8, 252, 236, 254 inc.4) del Código de Procedimiento Civil; arts. 15 y 16 de la Ley del Órgano Judicial y 1540 del Código Civil.
+
+Al respecto y revisado el Auto de Vista que se impugna, se evidencia que efectivamente el Tribunal de Alzada, de oficio, anuló obrados hasta el Auto de relación procesal, por las razones acusadas por el hoy recurrente, señalando: “Entonces se concluye que el Sr. Santiago Arispe Rojas (demandado), habiendo sido citado legalmente de forma personal con la demanda en fecha 31 de enero de 2006, (diligencia de fs. 8), presentó escrito de en fecha 18 de abril de 2006 (fs.71) por el cual responde a la demanda oponiendo excepciones perentorias, asimismo, reconviniendo (según nota de fs. 75), de donde se establece que el mismo está fuera de plazo previsto por ley para el efecto.”Señalando posteriormente como base legal de su resolución, los arts. 3 núm. 1, 87, 345 y 237-I del Código de Procedimiento Civil y el art. 17 de la Ley 025, bajo el fundamento que es deber de los Jueces como directores del proceso, velar porque los procesos se desarrollen en resguardo del debido proceso.
+
+Asimismo, de la revisión de los antecedentes de obrados, se evidencia sinlugar a dudas que ninguna de las partes ha reclamado este supuesto vicio en el que el Tribunal basó su decisión, siendo cierto igualmente que el actor, por memorial de fs. 80 a 81, hubo contestado a la acción reconvencional interpuesta por Santiago sin observar absolutamente nada al respecto, convalidando así la supuesta irregularidad, que tampoco ha sido motivo de reclamo ni mención en el recurso de apelación deducido por el actor, de loque se infiere que en previsión de los principios procesales explanados supra, aun en el supuesto de la existencia de la referida irregularidad que aduce el Tribunal, el mismo ha sido convalidado por las actuaciones del actor y no existe afectación alguna al debido proceso por este motivocomo erróneamente concluye el Ad quem, para retrotraer el proceso a estadíos que han precluido, aplicando la nulidad por la nulidad y cayendo en exacerbado rigorismo que lejos de contribuir en la solución del problema planteado por las partes, el mismo se agudiza y atenta contra los principios constitucionales de celeridad y eficacia y el derecho a una justicia pronta, oportuna y sin dilaciones.
+
+A lo anterior se debe añadir que a efectos de determinar la existencia o no del vicio acusado por el Tribunal, conviene revisar cronológicamente la secuencia de los actos procesales, de los cuales por la diligencia de notificación de fs. 8 y vlta., se tiene que Santiago Arispe Rojas y Delfín Baldelomar Pardo, fueron citados con la demanda el 31 de enero de 2006 y el 08 de febrero de 2006 respectivamente; que por memorial de fecha 03 de febrero de 2006 Santiago Arispe, interpuso excepciones previas de cosa juzgada y prescripción, las mismas que fueron rechazadas mediante Auto Interlocutorio de fecha 21 de febrero y notificadas a ambos demandados, el 28 de marzo de 2006, apelada por memorial de 31 de marzo de 2006; evidenciándose que Santiago Arispe Rojas, contestó a la demanda y opuso excepciones perentorias, mediante memorial de fecha 10 de abril de 2006, subsanado el 18 de abril de 2006, dentro del plazo establecido por el art. 345 del Código de Procedimiento Civil, en el entendido de que al haber opuesto excepciones previas de cosa juzgada y prescripción,el plazo para contestar a la demanda estaba suspendido por disposición expresa del art. 341 del Código de Procedimiento Civil, aspecto que no fue advertido por el Ad quem que solamente reparó en el supuesto vicio de la presentación extemporánea de la contestación y reconvención, amén de lo ya expuesto precedentemente sobre este aspecto, infiriéndose que el Tribunal actuó negligentemente en la revisión del expediente, anulando obrados indebidamente, soslayando los nuevos principios constitucionales que rigen las nulidades procesales e interpretando incorrectamente lo dispuesto por el art. 17 de la Ley 025 invocado por el Tribunal.
+
+Por las razones expuestas, habiéndose advertido que el Auto de Vista impugnado anuló obrados en forma indebida y siendo al respecto fundados los agravios acusados por el recurrente, corresponde fallar en la forma prevista por el art. 271 núm. 3) del Código de Procedimiento Civil y art. 106 del Procesal Civil.
+
+POR TANTO: La Sala Civil del Tribunal Supremo de Justicia del Estado Plurinacional de Bolivia, con la facultad conferida por el art. 42 parágrafo I núm. 1) de la Ley del Órgano Judicial de 24 de junio de 2010, y en aplicación de los arts. 271 núm. 3) y 275 del Código de Procedimiento Civil, ANULA Auto de Vista cursante de fs. 466 a 468, emitido el 07 de enero de 2014 por la Sala Civil Segunda del Tribunal Departamental de Justicia de Cochabamba, y dispone que previo sorteo y sin espera de turno emita nueva resolución que resuelva la apelación deducida contra la Sentencia, en apego a lo previsto por el art. 236 del Código de Procedimiento Civil.
+
+Al ser inexcusable el error, se impone multa a los vocales suscribientes del Auto de Vista, con descuento de un día de su haber mensual, tal efecto notifíquese a la dirección Administrativa y Financiera del Órgano Judicial.
+
+En virtud a lo previsto en el art. 17 parágrafo IV de la Ley del Órgano Judicial, remítase copia de la presente resolución al Consejo de la Magistratura a los fines consiguientes de ley.
+
+Regístrese, comuníquese y devuélvase.
+
+Relatora: Mgda. Dra. Rita Susana Nava Duran.
