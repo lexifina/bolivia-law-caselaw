@@ -1,0 +1,92 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-05-22
+number: "Auto Supremo 241/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/civil/civil-I/2014/as201421241.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Civil I"
+expediente: "PT-8-14-S"
+proceso: "Cumplimiento de Obligación emergente de hecho ilícito y"
+distrito: "Potosí"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Civil I, Auto Supremo 241/2014
+
+TRIBUNAL SUPREMO DE JUSTICIA
+
+S A L A C I V I L
+
+Auto Supremo: 241/2014
+
+Sucre: 22 de mayo 2014
+
+Expediente: PT-8-14-S
+
+Partes: Cooperativa de Ahorro y Crédito San Martín Ltda., mediante su
+
+apoderado el Abog. Roberto Delgado Condori. c/ Ana María Mercado
+
+Ramírez, Blanca Ramírez Vargas Vda. de Mercado, Mario Rollano
+
+Elías, Cristina Rasguido Sánchez, Judith Quispe Cornejo y los
+
+herederos de Amílcar Murillo López.
+
+Proceso: Cumplimiento de Obligación emergente de hecho ilícito y
+
+reconocimiento de deuda por desfase económico, más daños y
+
+perjuicios.
+
+Distrito: Potosí.
+
+VISTOS: El recurso de casación en el fondo de fs. 283 a 286 y vta., interpuesto por Roberto Delgado Condori apoderado de la Cooperativa de Ahorro y Crédito San Martín Ltda., contra el Auto de Vista Nº 225/2013 de fecha 20 de diciembre de 2013, cursante de fs. 278 a 281 vta., pronunciado por la Sala Civil y Comercial del Tribunal Departamental de Justicia de Potosí, dentro del proceso Ordinario doble de demanda principal de cumplimiento de obligación emergente de hecho ilícito y reconocimiento de deuda por desfase económico, más daños y perjuicios, seguido por la Cooperativa de Ahorro y Crédito San Martín Ltda., mediante su apoderado Roberto Delgado Condori, contra Ana María Mercado Ramírez, Blanca Ramírez Vargas Vda., de Mercado, Mario Rollano Elías, Cristina Rasguido Sánchez, Judith Quispe Cornejo y los herederos de Amílcar Murillo López; y demanda reconvencional de nulidad de documento privado sujeto a aclaración de fecha 30 de noviembre de 2000 seguido por Ana María Mercado Ramírez, contra la Cooperativa de Ahorro y Crédito San Martín Ltda., representada por Edgar Rudy Elías Nogales; la concesión de fs. 293; los antecedentes del proceso; y:
+
+CONSIDERANDO I: ANTECEDENTES DEL PROCESO:
+
+Tramitado el Proceso, el Juez de Partido Tercero en lo Civil y Comercial, emitió la Sentencia Nº 0032/2013, de fecha 27 de septiembre de 2013, cursante de fs. 241 a 262, declarando improbada la demanda principal de Cumplimiento de obligación e
+mergente de hecho ilícito y reconocimiento de deuda, interpuesta por la Cooperativa de ahorro y crédito San Martín Ltda., mediante su apoderado Roberto Delgado Condori, contra Ana María Mercado Ramírez, Blanca Ramírez Vargas Vda. de Mercado, Mario Rollano Elías, Cristina Rasguido Sánchez, Judith Quispe Cornejo y los herederos de Amílcar Murillo López; de igual forma declaró improbada la demanda reconvencional de nulidad del documento privado sujeto a aclaración de 30 de diciembre de 2000 interpuesto por Ana María Mercado Ramírez en contra de la Cooperativa de ahorro y crédito San Martín Ltda. representada por Edgar Rudy Elías Nogales (Presidente del Consejo de Administración), sin costas por tratarse de un proceso doble; asimismo, declaran probadas las excepciones de prescripción y falta de acción y derecho, opuesta por la co-demandada Judith Quispe Cornejo contra la demanda principal, con costas a la parte demandante principal sólo con relación a las dos excepciones.
+
+Contra la referida Sentencia, Roberto Delgado Condori por la Cooperativa de ahorro y crédito San Martín Ltda., interpuso recurso de apelación cursante de fs. 264 a 268.
+
+En merito a esos antecedentes, la Sala Civil y Comercial del Tribunal Departamental de Justicia de Potosí, emitió el Auto de Vista Nª 225/2013 de fecha 20 de diciembre de 2013 cursante de fs. 278 a 281, por el que confirma la Sentencia Nº 0032/2013 de fecha 27 de septiembre de 2011. Con costas.
+
+Resolución que dio lugar al recurso de casación en el fondo, interpuesto por Roberto Delgado Condori apoderado de la Cooperativa de Ahorro y Crédito San Martin Ltda., mismo que se pasa a considerar y resolver.
+
+CONSIDERANDO II: HECHOS QUE MOTIVAN LA IMPUGNACIÓN:
+
+El recurrente denuncia error de hecho en la apreciación de la prueba, argumentando que el Tribunal Ad quem, distorsionó y apreció equivocadamente el contenido del documento privado sujeto a aclaración, en razón a que el Auto de Vista de manera errónea refirió que, al no efectuarse la aclaración al cual estaba sujeto el documento privado, no se conocería el monto especifico o definitivo, por lo que dicha obligación no podría considerarse suma líquida y exigible, por cuanto tampoco habría un plazo que se haya acordado. Asimismo, aduce que el Tribunal de apelación realizó una apreciación contradictoria del documento privado sujeto a aclaración, puesto que por una parte referiría que ninguna cláusula o tenor describiría que Ana María Mercado reconocería dicho desfase y monto como una obligación, y por otra que sí reconoce dicho desfase en la suma de $us. 25.000.- generando de esta manera incertidumbre que reflejaría manifiesta equivocación corroborado por las literales de fs. 51 y 52 de obrados.
+
+Asimismo, aduce que se realizó una infracción directa de los arts. 311 y 312 del Código Civil por no haberse aplicado correctamente estás normas jurídicas al caso de Autos.
+
+De igual forma, señala que el documento privado sujeto a aclaración en el que la demandada Ana María Mercado Ramírez reconoce el desfase económico y se obliga a restituir el monto que arroja la aclaración para lo cual ofrece una garantía personal solidaria y mancomunada, y pese a no estar convenido el plazo de cumplimiento, el acreedor puede perseguir inmediatamente el cumplimiento, sin embargo, el Tribunal Ad quem realiza una interpretación errónea del art. 496 inc. 4) del Código Civil, toda vez que este precepto, establece que la condición suspensiva, que en este caso sería la aclaración contable, se tiene por cumplida cuando dentro del plazo estipulado no se cumple la condición, tornándose en pura y simple.
+
+Finalmente el recurrente denuncia infracción directa de los arts. 956 y 984 del Código Civil, consistente esta violación en el hecho de que el Tribunal de Alzada no dio aplicación de esas normas al caso de Autos, debido a que no se hubiera tomado en cuenta que el hecho ilícito fue el resultado de la conducta culposa con la que la demandada habría manejado los recursos económicos de la cooperativa, asimismo, de una conducta dolosa porque, la demandada como contadora conocía sus funciones de llevar un manejo contable de acuerdo a las normas generales y específicas de contabilidad y aun así incumplió premeditadamente con sus funciones generando un daño patrimonial a la Cooperativa. De esta manera el Tribunal de Alzada incurrió en error de derecho al no haber dado una correcta aplicación de los artículos supra mencionados, vulnerando el principio de seguridad jurídica, así como el de legalidad y verdad material, toda vez que el auto de vista genera incertidumbre de la situación patrimonial de la cooperativa.
+
+En base a esos antecedentes y de conformidad con los arts. 250 y 253 inc. 1) y 3) del Código de Procedimiento Civil, solicita Casar el Auto de Vista, fallando en lo principal aplicando las leyes infringidas y declarando probada la demanda, con costas.
+
+CONSIDERANDO III:
+
+FUNDAMENTOS DE LA RESOLUCIÓN:
+
+Antes de ingresar a considerar el recurso en sí, y toda vez que el recurrente denunció error de hecho y de derecho en sus agravios, previamente debemos señalar que, el error de hecho y derecho en la apreciación de la prueba emerge de la actividad incorrecta del Juez respecto a la consideración de las pruebas con relación a la verdad histórica de los hechos que los vinculan; se presenta por una parte cuando se otorga a las pruebas un valor diferente al que la ley les asigna o se haya restado su valor legal o siendo esenciales, se haya omitido valorarlas, lo cual a sus vez deriva en aplicación incorrecta de la ley; por otra parte el error se presenta cuando en la apreciación de dichas pruebas no se haya aplicado correctamente las reglas de la lógica, la experiencia y la sana crítica, de tal modo que el error genere una evidente injusticia; cuando los Tribunales de instancia incurren en tales situaciones o disfrazan bajo la apariencia de simples declaraciones, verdaderas apreciaciones jurídicas, se abre la competencia del Tribunal de casación para la revisión de las pruebas, sin que ello implique rebasar la actividad jurisdiccional de los de instancia; en base a esas consideraciones se pasa a resolver el recurso.
+
+Con relación al error de hecho y la interpretación errónea del art. 496 inc. 4) del Código Civil en la apreciación del documento privado sujeto a aclaración de fecha 30 de diciembre de 2000, cursante de fs. 47 a 49 de obrados, que fue suscrito entre Ana María Mercado Ramírez y Edgar Rudy Elías Nogales en su calidad de Presidente del Concejo de Administración de la Cooperativa de Ahorro y Crédito San Martin y Edgar Estrada Lozano en su calidad de tesorero, y que el mismo se encuentra debidamente reconocido; se debe señalar que dicho documento establece en sus cláusulas que, emergente de un balance contable de la gestión 1995 a 2000, respecto a los ingresos y egresos monetarios de la cooperativa se reportó un desfase económico que asciende a $us 25.000.- aproximadamente, cuyo manejo, recepción, depósito bancario y arqueo diario se encontraba bajo la responsabilidad de la contadora y cajera de la institución, habiendo ejercido dichas funciones durante esas gestiones Ana María Mercado Ramírez, Judith Quispe Cornejo, Cristina Rasguido Sánchez y Amílcar Murillo López. El monto que arrojó este desfase económico, fue reconocido por Ana María Mercado Ramírez, empero sujeto a una aclaración contable posterior, de los resultados de la revisión contable, en razón a que ella no fue la única responsable del manejo económico, por lo que acordó que después de la aclaración contable, el dinero sería restituido en el monto que arroje la misma, razón por la cual otorgó garantía personal y solidaria de los señores Mario Rollano Elías y Blanca Ramírez Vda. de Mercado. Con relación a la aclaración que debía realizarse, se estableció que el mismo se efectuaría dentro el plazo de 20 días computables a partir del 2 al 22 de enero del 2001 a instancia de Ana María Mercado Ramírez y que el monto que arroje dicha aclaración se constituirá en suma liquida y exigible dentro de un plazo que posteriormente se acordaría.
+
+De lo manifestado se tiene que, el documento privado sujeto a aclaración, respecto a la restitución del desfase económico, el mismo, dependía de una aclaración contable que debió realizar Ana María Mercado Ramírez hasta el 20 de enero de 2001, pues dicho monto, se constituiría en suma liquida y exigible que, como claramente lo señala el documento privado, sería exigible en un plazo a determinarse de manera posterior a dicha aclaración, por lo tanto, al no existir un documento en el que se conozca el monto exacto a ser exigido, toda vez que la documental de fs. 51 consistente en una carta, a la cual hace referencia el recurrente, Ana María Mercado Ramírez hace conocer que al haber sufrido un robo ella se haría responsable de dicho monto; de esta manera si el recurrente consideró que la documental de fs. 51 de fecha 15 de febrero de 2000, es decir posterior al plazo establecido en el documento privado, se constituía en el documento de aclaración contable, éste debió realizar un acuerdo para establecer el plazo para la restitución, en aplicación a lo acordado en la cláusula tercera del documento privado sujeto a aclaración, empero en el expediente, tampoco cursa documento alguno que haga alusión a dicho acuerdo. De lo manifestado se concluye que no se puede exigir el cumplimiento de obligación si no se cumplió con la condición de presentar la aclaración contable y menos se acordó de manera posterior un plazo para cumplir con la restitución de un monto que no se conoce, pues cuando existe una cláusula suspensiva, la condición no es realizable mientras no se efectúe la condición puesta, toda vez que el contrato condicional al no tener plazo vencido no tiene fuerza ejecutiva, por lo que se deduce que no existió error de hecho en la apreciación del documento privado sujeto a aclaración ni interpretación errónea del art. 496 inc. 4) del Código Civil.
+
+En ese orden y dando respuesta a los agravios denunciados por el recurrente, con relación a la contradicción del reconocimiento o no, que realiza Ana María Mercado Ramírez del desfase económico, el Auto de Vista, establece de manera clara que, si bien es evidente que ella reconoce la existencia de un desfase económico que asciende aproximadamente a $us 25.000.- tal como lo demuestra la cláusula segunda del documento privado sujeto a aclaración, empero, en dicha cláusula también se estableció que la misma estaría sujeta a una aclaración contable posterior, en razón a que ella no sería la única persona responsable del manejo económico de la institución, por lo expuesto es que el Auto de Vista señaló que Ana María Mercado Ramírez lo único que reconoció fue el desfase económico y no así honrar el mismo, pues si bien es cierta la existencia de dicho desfase, en ninguna cláusula o documento presentado en el proceso, la co demandada reconoce dicho desfase y monto como una obligación que ella deba restituir en adelante, toda vez que dicho desfase estaba sujeto a una aclaración contable en el que se conocería la suma exacta a ser restituida, situación que no ocurrió, por cuanto no existe aclaración, plazo y monto, por lo tanto no se establece el reconocimiento manifiesto ni expreso de deuda, sino simplemente de un desfase económico, razón por la cual no resulta ser evidente lo denunciado por el recurrente.
+
+Respecto a la infracción del art. 311 del Código Civil que hace referencia al tiempo de cumplimiento de las obligaciones, éste señala: “Cuando no hay tiempo convenido, el acreedor puede exigir inmediatamente el cumplimiento a no ser que los usos o la naturaleza de las prestaciones o bien el modo y lugar de cumplimiento hagan necesario un plazo, que fijará el Juez, si las partes no se avienen en determinarlo”, al respecto Carlos Morales Guillen en su libro Código Civil Concordado y anotado, al hacer referencia a Capitant, señala “Las obligaciones condicionales o sujetas a término, no caen dentro del dominio de aplicación de esta regla, se hacen exigibles cumplida la obligación o vencido el plazo”; con relación a la infracción del art. 312 del Código Civil, cuyo texto, con relación al término dependiente de la voluntad de las partes, expresa: “Cuando el término se deja a voluntad del deudor o del acreedor y no lo llegan a establecer, el Juez puede hacerlo, a pedido de uno u otros respectivamente, considerado las circunstancias”, al respecto debemos señalar que tal y como lo expresa el documento privado sujeto a aclaración de fecha 30 de diciembre de 2000, el plazo debió ser acordado una vez realizada la aclaración contable, es decir que para establecer el plazo en el cual debió reclamarse la suma liquida y exigible que emanaría de dicha aclaración, previamente debió realizarse la misma, empero en el caso de Autos al no haberse realizado aclaración alguna, tampoco se acordó el plazo para la restitución, por lo tanto el Tribunal de Apelación obró correctamente.
+
+Finalmente, el recurrente denuncia infracción directa de los arts. 956 y 984 del Código Civil por no haberse aplicado las mismas al caso de Autos, al respecto debemos señalar previamente que el recurrente en su calidad de apoderado de la Cooperativa de Ahorro y Crédito San Martín Ltda., en la vía ordinaria demandó cumplimiento de obligación emergente de hecho ilícito y reconocimiento de deuda por desfase económico, sustentando sus pretensiones en los arts. 984 y 956 del Código Civil, pero durante la tramitación del proceso, no demostró que Ana María Mercado Ramírez se haya apoderado ilícitamente de la suma de $us. 26.055, 86, o que negligentemente haya ocasionado el desfase económico en la Cooperativa y tampoco demostró que haya reconocido de manera voluntaria y unilateral dicha deuda o haya asumido dicha obligación, de igual forma la parte actora no demostró que la obligación cuyo cumplimiento se exige, haya emergido de un hecho ilícito, o que en el documento privado sujeto a aclaración de 30 de diciembre de 2000 se haya determinado un hecho doloso o culposo por parte de la codemandada y en razón a que tampoco se demostró la existencia de un acuerdo en el que se establezca plazo alguno para la restitución del monto emergente de la aclaración contable a la cual estaba sujeta el documento privado, aspectos que al encontrarse establecidos en el auto de relación procesal, debieron ser demostrados por la parte actora, puesto que la carga de la prueba incumbe al actor en cuanto al hecho constitutivo de su derecho, ya que quien pretende en juicio un derecho, debe probar el hecho o hechos que fundamentan su pretensión, conforme lo establece el art. 1283 del Código Civil con relación al art. 375 del Código de Procedimiento Civil; por lo que no resulta evidente la violación de los arts. 956 y 984 del Código Civil, ni la vulneración de los principios de seguridad jurídica, legalidad y verdad material a los que de manera general hace referencia el recurrente.
+
+Por las razones expuestas, corresponde a éste Tribunal resolver conforme lo estipulado en los arts. 271 núm. 2) y 273 del Código de Procedimiento Civil.
+
+POR TANTO: La Sala Civil del Tribunal Supremo de Justicia del Estado Plurinacional de Bolivia, con la facultad conferida por el art. 42 parágrafo I. núm. 1) de la Ley del Órgano Judicial y en aplicación a lo previsto en los arts. 271 núm. 2) y 273 del Código de Procedimiento Civil, declara INFUNDADO el recurso de casación en el fondo, de fs. 283 a 286 y vlta., interpuesto por Roberto Delgado Condori apoderado de la Cooperativa de Ahorro y Crédito San Martín Ltda., contra el Auto de Vista Nº 225/2013 de fecha 20 de diciembre de 2013, cursante de fs. 278 a 281vta., Con costas.
+
+Se regula honorarios del abogado en la suma de Bs. 1.000.-
+
+Regístrese, comuníquese y devuélvase.
+
+Relatora: Mgda. Rita Susana Nava Durán.
