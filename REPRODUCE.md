@@ -1,0 +1,1 @@
+Built by Lexifina's bocaselaw scripts: gaceta.py downloads the Gaceta Constitucional Plurinacional tomos from tcpbolivia.bo and splits them into resolutions; ia.py reads the Internet Archive copies of the courts' former public decision pages; build.py writes one file and one commit per decision in decision-date order and leaves out protected cases.

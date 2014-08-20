@@ -1,0 +1,11 @@
+{
+  "path": "bolivia/national/caselaw",
+  "name": "Bolivia: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "bo/national/caselaw",
+  "coverage": "14,894 constitutional decisions and 8,612 autos supremos, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
