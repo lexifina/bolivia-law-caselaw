@@ -1,0 +1,71 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-09-23
+number: "Auto Supremo 289/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/Autos%20Supremos/social/social-II/2014/as201432289b.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Social II"
+expediente: "SSA.II-SCZ.289/2014"
+relator: "Dr. Gonzalo Miguel Hurtado Zamorano"
+distrito: "Santa Cruz"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Social II, Auto Supremo 289/2014
+
+SALA SOCIAL Y ADMINISTRATIVA
+
+SEGUNDA
+
+Auto Supremo Nº 289/2014.
+
+Sucre, 23 de septiembre de 2014.
+
+Expediente: SSA.II-SCZ.289/2014.
+
+Distrito: Santa Cruz.
+
+Magistrado Relator: Dr. Gonzalo Miguel Hurtado Zamorano.
+
+VISTOS: El recurso de casación en el fondo y en la forma de fs. 281 a 286 interpuesto el Centro Escolar Alemán, representado por Jaime Pérez Viviani contra el Auto de Vista Nº 10 de 31 de enero de 2014 cursante de fs. 275 a 277, emitido por la Sala Social Administrativa del Tribunal Departamental de Justicia de Santa Cruz, dentro del proceso social de reincorporación seguido por Rosa Abolnik Rodas contra el Colegio Alemán Deutsche Schule, la respuesta de fs. 289 a 290, el auto de fs. 292 que concedió el recurso, los antecedentes procesales, y;
+
+CONSIDERANDO: Que, tramitado el proceso laboral, el Juez de Partido Primero de Trabajo y Seguridad Social de la ciudad de Santa Cruz, pronunció la Sentencia Nº 405 de 16 de julio de 2013 de fs. 247 a 250, declarando probada la demanda de fs. 7 a 9, ordenando que el Centro Escolar Alemán, representado por su actual presidente, proceda a restituir al puesto de trabajo que la demandante Rosa Albonik Rodas tenía al momento de su despido con el reconocimiento de salarios devengados y demás derechos, con costas. Por Auto de 15 de agosto de 2013 (fs. 256), se complementa que el pago de salarios devengados sea desde la fecha que fue destituida.
+
+En grado de apelación deducida por el representante del Centro Escolar Alemán de fs. 257 a 260, la Sala Social y Administrativa del Tribunal Departamental de Santa Cruz, pronunció el Auto de Vista Nº 10 de 31 de enero de 2014 de fs. 275 a 277, confirmando en todas sus partes la Sentencia Nº 405 de 16 de julio de 2013 y el Auto de Nº 1582 de 15 de agosto de 2013, ambos emitidos por el Juez Primero de Partido del Trabajo y Seguridad Social; en aplicación del art. 48 de la Constitución Política del Estado y art. 4 de la Ley General del Trabajo y los principios que rigen en materia laboral. Con costas.
+
+Dicho fallo motivó el recurso de casación en el fondo y en la forma de fs. 281 a 286 interpuesto por Jaime Pérez Viviani, en representación del Centro Escolar Alemán, manifestando en síntesis lo siguiente:
+
+En el fondo, que el tribunal de alzada incurrió en error de hecho al dictar la resolución recurrida porque restó importancia a las pruebas documentales, así como a las opiniones de profesionales que cursan a fs. 26 a 27, 109 y 110, 111, 114, 115, 116, 117, 118 y 120, 121-122, 199 y 201; que se tomó en cuenta las testificales de cargo de fs. 69 a 71 y 134 a 136, como contundentes para el fallo, cuando debieron ser consideradas todas las pruebas en conjunto, frente a otros medios que otorgaron mayor convicción sin violar la regla de la sana crítica que todo administrador de justicia debe aplicar al momento de valorar las pruebas y dictar sentencia.
+
+Señaló también que el tribunal de alzada, aplicó incorrectamente el art. 10 del D.S. 28699 de 1 de mayo del 2006, porque si bien es cierto que ésta norma estipula que la persona que fue despedida sin justa causa, puede optar por su reincorporación acudiendo ante el Ministerio de Trabajo, que emitirá el instructivo para la reincorporación y así acudir a la vía ordinaria, donde las partes pueden demostrar si el despido es con justa casusa; de obrados se evidencia que la demandante incumplió con el contrato, donde se estipulaba el lugar de trabajo, al dirigirse y llevar a las alumnas a otro lugar a realizar sus labores, provocando daños físicos a una de ellas, incurriendo así, en la causal del inc. e) del art. 16 de la Ley General del Trabajo y art. 9 inc. e) del Decreto Reglamentario; que no puede alegarse lo dispuesto en la Resolución Administrativa Nº 67/2009 de 9 de diciembre de 2009, R.A. Nº 002/2010 de 15 de enero de 2010 y la Resolución Ministerial Nº 457/2010 de 11 de junio de 2010, al considerar que no le correspondería la reincorporación, que las resoluciones administrativas no cuentan con el carácter de cosa juzgada, sino simplemente tienen carácter provisional, según dispone en este sentido la SC-38/2014 de 3 de enero de 2014.
+
+En la forma, acusó violación del art. 236 del Código de Procedimiento Civil, porque el tribunal de alzada no se pronunció sobre todos los puntos apelados, limitándose a realizar un pequeño preámbulo sobre la estabilidad laboral, incumpliendo con las previsiones de la norma citada y el art. 90 del Código de Procedimiento Civil, cuya inobservancia acarrea la nulidad de oficio, porque se vulneró el debido proceso.
+
+Asimismo, denunció la violación del art. 252 del Código de Procedimiento Civil, porque el tribunal de alzada a raíz de la disidencia al proyecto del Vocal Relator Sergio Cardona, formulada por los Vocales Edgar Carrasco Sequeiros y Jimmy López Rojas, consta a fs. 274, haberse realizado nuevo sorteo, quedando como Vocal Relator el Dr. Jimmy López Rojas, actuado que se encuentra terminantemente prohibido, porque ante la disidencia del segundo, este debió elaborar nuevo proyecto al convertirse en segundo relator, para que recién el tercer Vocal dirima apoyando al primer proyecto o en su caso a la disidencia; por lo que no habiendo actuado de este modo el tribunal de alzada, contradice al A.S. 194/2013 de 17 de abril de 2013, viciando de nulidad el proceso, conforme al art. 90 del Código de Procedimiento Civil.
+
+Concluyó solicitando al Tribunal Supremo de Justicia, case el Auto de Vista Nº 10/2014 del 31 de enero de 2014 y declare improbada la demanda de reincorporación y/o en su caso luego de la revisión del proceso, se anule obrados hasta el vicio más antiguo al amparo del art. 252 del C.P.C.
+
+CONSIDERANDO II: Que con carácter previo y antes de considerar los fundamentos del recurso planteado, el Tribunal de casación tiene la obligación de revisar las actuaciones procesales que llegan a su conocimiento, a fin de establecer si concurrieron irregularidades procesales en la tramitación de los procesos, conforme establece el art. 17 de la Ley del Órgano Judicial, para imponer en su caso, la sanción que corresponda o determinar si correspondiere, cuando el acto omitido lesione la garantía constitucional del debido proceso, haciendo insubsanables las consecuencias materiales y jurídicas del mismo, la nulidad de obrados de oficio, según prevé el art. 252 del Código de Procedimiento Civil, aplicable por mandato del art. 252 del Código Procesal del Trabajo, de lo que se establece lo siguiente:
+
+El tribunal de apelación al ser un tribunal colegiado, recibido el proceso, este deberá ser radicado, conforme al art. 231 y siguientes del Código de Procedimiento Civil, hasta el decreto de Autos, conforme al art. 234 del mismo Adjetivo Civil, con relación a los arts. 208 y 209 del Código Procesal del Trabajo, debiendo sortearse entre los miembros que integran la Sala, fecha a partir de la cual corre el término para la emisión del auto de vista que resolverá el recurso de apelación.
+
+El sorteo es un acto fundamental, de cuya transparencia trasunta la imparcialidad de la justicia, además confiere competencia exclusiva al Vocal Relator para proyectar la resolución de la causa dentro del plazo previsto por ley, acto seguido, los demás miembros del tribunal harán conocer su conformidad o disidencia por turno con el proyecto del relator, en caso de existir disidencia o criterios diferentes entre los Vocales que conforman la Sala, se debe convocar a Vocales de la otra Sala Social, en su caso a los de la Sala Penal. El incumplimiento de estas formalidades, vulneran las formas esenciales del proceso que interesan al orden público, conforme manda el art. 252 y 90 del Código de Procedimiento Civil.
+
+El art. 208 del Código Procesal del Trabajo, establece que recibido el expediente por el superior, es decir por el tribunal de apelación, este debe actuar conforme a las reglas del Código de Procedimiento Civil, reduciendo el plazo probatorio, si procede a cinco días. En coherencia con esta disposición, el art. 209 del mismo adjetivo laboral, señala que el Auto de Vista debe ser emitido en el término de diez días de sorteado el expediente, y de cinco días en los autos interlocutorios.
+
+En el marco descrito, corresponde señalar que en el caso de autos, de la revisión de los datos que informan al proceso, se advierte que luego del decreto de “Autos”, cursa el sello de sorteo de la causa, ambos de fecha 24 de enero de 2014, siendo el Vocal Relator el Dr. Sergio Cardona Chávez. Luego, a fs. 274, consta la nota de 30 de enero de 2014, suscrita por la Secretaria de Cámara, Rosse Mary Fernández Guzmán, refiriendo que ante la disidencia de los Vocales Dr. Edgar Carrasco Sequeiros y Dr. Jimmy F. López Rojas, con el Proyecto del Vocal Relator Dr. Sergio Cardona Chávez, procede a un segundo sorteo el 30/01/2014 entre los dos Vocales –disidentes-, quedando como Relator el Vocal Jimmy López Rojas, pronunciando el Auto de Vista Nº 10/2014 de fecha 31 de enero de 2014; esta resolución fue impugnada por recurso de casación en la forma y en el fondo.
+
+Ahora bien, de los actuados descritos, se establece que realizado el primer sorteo en fecha 24 de enero de 2014, en el que se constituyó relator el Vocal Sergio Cardona Chávez, una vez presentado el proyecto, el segundo Vocal si no estaba de acuerdo con el primer proyecto debió presentar su disidencia de manera fundamentada y convertirse automáticamente en segundo relator, presentando ambos proyectos al tercer Vocal para que dirima entre el primer y segundo proyecto, o en su caso adherirse a la disidencia y, conforme prevé el art. 53 de la Ley del Órgano Judicial, al existir dos votos conformes, debieron emitir el fallo respectivo, sin necesidad de realizar un segundo sorteo entre los Vocales -disidentes de la misma Sala- el 30 de enero de 2014, conforme erradamente procedió la Secretaria de Cámara y consentido por los Vocales, sin justificativo alguno y en total desconocimiento del art. 209 del Código Procesal del Trabajo, que no establece un segundo sorteo para resolver una causa, sino simplemente el “sorteo de causa”, es decir, una vez sorteado el proceso para resolución concluye con la emisión del auto de vista dentro del plazo previsto por ley.
+
+A los fundamentos expuestos, es preciso referirnos a la tutela constitucional del debido proceso, que conlleva a que todo proceso debe tramitarse observando las formas esenciales que rigen al mismo, emitiéndose las actuaciones procesales -decretos, autos, sentencia, auto de vista, entre otros-, con la formalidad que impone el procedimiento, toda vez que la inobservancia de las formas de garantía del debido proceso pone en riesgo la eficacia de la actuación procesal porque la hace susceptible de invalidación. La irregularidad por si sola determina la posibilidad de invalidar la actuación, por lo que resulta imperioso aniquilar la actuación defectuosa con la finalidad de lograr la sanidad procesal, en aras de impartir justicia a las partes involucradas en la controversia, porque convalidar la misma sería ingresar en desconocimiento de las normas procesales que rigen en cada acto del proceso; de ahí que su inobservancia viola el debido proceso reconocido por el art. 115.II de la Constitución Política del Estado, catalogado también como un derecho humano por el art. 8 de la Convención Americana sobre Derechos Humanos y 14 del Pacto Internacional de Derechos Civiles y Políticos, entendido por el Tribunal Constitucional Plurinacional como el derecho de toda persona a un proceso justo y equitativo, en el que sus derechos se acomoden a lo establecido por las disposiciones generales aplicables a todos aquellos que se hallen en una situación similar, es decir que comprende el conjunto de requisitos que deben observarse en las instancias procesales, a fin de que las personas puedan defenderse adecuadamente ante cualquier tipo de acto emanado del Estado que pueda afectar esos derechos reconocidos por la constitución y los instrumentos internacionales señalados, aspecto que en el caso de autos no fue observado por el tribunal de alzada, al imprimir el trámite del recurso de apelación de fs. 257 a 260 de obrados.
+
+En consecuencia, siendo evidente que el tribunal de alzada incurrió en vulneración del debido proceso, vulnerando las formas esenciales del proceso, en cumplimiento a lo previsto por el art. 17.II de la Ley del Órgano Judicial, arts. 90 y 252 del compilado procesal civil, corresponde resolver en aplicación a los arts. 254 inc. 7) y 271 inc.3) y 275 del Código de Procedimiento Civil, aplicables por mandato del art. 252 del Código Procesal del Trabajo.
+
+POR TANTO: La Sala Social y Administrativa Segunda del Tribunal Supremo de Justicia, con la facultad conferida por los arts. 184.I de la Constitución Política del Estado y el art. 42. I. 1 de la Ley del Órgano Judicial No. 025 de 24 de junio 2010, ANULA obrados hasta el sorteo de la causa de fs. 273 inclusive, disponiendo que el tribunal de alzada a la brevedad posible sin espera de turno, previo nuevo sorteo de la causa, emita el respectivo auto de vista, conforme a las recomendaciones insertas en el presente Auto Supremo; sin dilación alguna.
+
+Por Secretaría de Sala, cúmplase con lo previsto en el artículo 17. IV de la Ley del Órgano Judicial.
+
+Se llama la atención a los Vocales de la Sala Social y Administrativa, por no observar y supervisar las funciones del personal de su dependencia.
+
+Se llama severamente la atención a la Secretaria de Cámara de la Sala Social y Administrativa, por incurrir en el incumplimiento de sus funciones, imponiéndole una multa de Bs.100, descontable por habilitación.
+
+Regístrese, notifíquese y devuélvase.
