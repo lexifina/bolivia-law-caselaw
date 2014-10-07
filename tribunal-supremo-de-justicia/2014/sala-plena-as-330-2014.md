@@ -1,0 +1,592 @@
+---
+court: "Tribunal Supremo de Justicia de Bolivia"
+date: 2014-10-07
+number: "Auto Supremo 330/2014"
+url: "https://tribunalsupremo.organojudicial.gob.bo/AS/plena/SE-2014/se201400330.html"
+source: "Tribunal Supremo de Justicia, autos supremos publicados en tribunalsupremo.organojudicial.gob.bo (copia del Internet Archive)"
+sala: "Sala Plena"
+expediente: "129/2008"
+proceso: "Contencioso Administrativo"
+relator: "Fidel Marcos Tordoya"
+---
+
+# Tribunal Supremo de Justicia de Bolivia, Sala Plena, Auto Supremo 330/2014
+
+SALA PLENA
+
+SENTENCIA:
+
+330/2014.
+
+FECHA:
+
+Sucre, 7 de octubre de 2014.
+
+EXPEDIENTE:
+129/2008.
+
+PROCESO:
+
+Contencioso Administrativo.
+
+PARTES:
+Cooperativa de Telecomunicaciones Santa
+Cruz (COTAS LTDA.) contra la Superintendencia General del Sistema de Regulación
+Sectorial (SIRESE).
+
+PRIMER MAGISTRADO RELATOR: Fidel Marcos Tordoya
+Rivas.
+
+SEGUNDO MAGISTRADO RELATOR: Jorge Isaac von
+Borries Méndez.
+
+Pronunciada en el proceso
+contencioso administrativo seguido por la Cooperativa de Telecomunicaciones
+Santa Cruz COTAS Ltda. contra la Superintendencia General del Sistema de
+Regulación Sectorial (SIRESE), actualmente a cargo del Ministerio de Obras
+Públicas, Servicios y Vivienda.
+
+VISTOS EN SALA
+PLENA: La demanda contencioso
+administrativa de fojas 253 a 263, impugnando la Resolución Administrativa Nº
+1607 de 02 de enero de 2008; la respuesta de fojas 269 a 273 y los antecedentes
+procesales.
+
+CONSIDERANDO
+I: Que la Cooperativa de
+Telecomunicaciones Santa Cruz COTAS Ltda., representada por Luis Fernando Soria
+Cuellar, interpone demanda contenciosa administrativa, fundamentando su acción
+en síntesis lo siguiente:
+
+Señala que la
+Superintendencia de Telecomunicaciones (SITTEL), mediante Resolución
+Administrativa Regulatoria (R.A.R.) Nº 2005/2123 de 05 de diciembre de 2005,
+aprobó la Oferta Básica de Interconexión (O.B.I.) para Operadores de Redes
+Públicas y Proveedores de Servicios Públicos de Telecomunicaciones de COTAS
+Ltda.
+
+Indica que el 09 de febrero
+de 2007, Julio Cornejo Paye presentó reclamación en la oficina de ODECO de
+COTAS-La Paz, por supuestos problemas de facturación del servicio de larga
+distancia nacional de la línea telefónica Nº 2864197, registradas en los meses
+de octubre, noviembre, diciembre de 2006 y enero de 2007, misma que fue
+declarada improcedente, debido a que efectuado el análisis y verificación
+correspondiente, se confirmó que las llamadas facturadas con el operador de
+larga distancia COTAS Ltda., fueron realizadas con absoluta
+normalidad.
+
+Refiere que la entidad
+ahora demandante, fue notificada por la R.A.R. Nº 2007/0799 de 22 de enero de
+2007, mediante el cuál se formularon cargos contra COTAS Ltda., refiriendo la
+presunta comisión de la infracción establecida en el “Art. 15 parágrafo I inc. a)” del Decreto Supremo Nº 25950 de 20 de octubre
+de 2000; referido a facturación “indebida y/o deficiente y/o cobro” indebido de tarifas.
+
+Con Auto de Apertura de
+Término Probatorio de 19 de abril de 2007, el ente regulador dispuso se
+probara: a) Informe sobre si la línea telefónica Nº 2864197 contaba con algún
+servicio de restricción de llamadas en los meses de octubre, noviembre,
+diciembre de 2006 y enero de 2007; b) Acta de inspección técnica de la línea
+telefónica Nº 2864197; y, c) Registro de llamadas salientes de la mencionada
+línea telefónica, según registro de la central local en los meses de octubre,
+noviembre, diciembre de 2006 y enero de 2007. Indica que con nota COTAS GG Nº
+208/2007, se dio respuesta a la antedicha resolución.
+
+Finalmente fueron
+notificados con la R.A.R. Nº 2007/13010 de 24 de mayo de 2007, que declaró
+fundada la reclamación del usuario e instruyó a COTAS Ltda., dar de baja o
+realizar la devolución en caso de haber cobrado el monto facturado por los
+meses de octubre, noviembre, diciembre de 2006 y enero de
+2007.
+
+Contra dicha resolución,
+presentó Recurso de Revocatoria, resuelto por la misma Superintendencia de
+Telecomunicaciones (SITTEL), que mediante R.A.R. Nº 2007/2128 de 30 de julio de
+2007, resuelve rechazar el referido Recurso. Finalmente, el Recurso Jerárquico
+interpuesto por la entidad ahora demandante, fue resuelto por la
+Superintendencia General del Sistema de Regulación Sectorial (SIRESE), con la
+emisión de la Resolución Administrativa Nº 1607 de 02 de enero de 2008,
+impugnada en el presente proceso, misma que confirma la R.A.R. Nº 2007/2128 de
+30 de julio de 2007 y en su mérito la R.A.R. Nº 2007/1310 de 24 de mayo de
+2007.
+
+Señala que el órgano
+regulador en su rol de investigador y buscador de la VERDAD MATERIAL, debió
+tomar en cuenta las características técnicas del escenario, toda vez que al
+estar implícita una interconexión, da lugar a la existencia de un tercer actor,
+en este caso, la Cooperativa de Telecomunicaciones de La Paz (COTEL), que tiene
+las mismas posibilidades de presunto infractor, cuyos descargos y
+pronunciamientos son fundamentales para alcanzar la verdad material, que bajo
+ningún concepto puede ser “obviada”, por
+mandato del inc. d) del art. 4 de la Ley Nº 2342, debiendo adoptar las medidas
+probatorias necesarias aun cuando éstas no hayan sido propuestas por los
+administrados; y el haber emitido una resolución sin sujeción a lo indicado,
+conlleva transgresión a la norma procesal, causando indefensión a COTAS
+Ltda.
+
+Indica que SITTEL ordenó a
+COTAS Ltda., la producción de pruebas que no están bajo su alcance técnico ni
+contractual, causándole un total estado de indefensión, al pedir información
+que COTAS Ltda., que técnicamente no puede proporcionar, por ejemplo
+información referida a la Red del Operador dueño de la red local a la que
+pertenece el usuario Julio Cornejo Payne, en este caso la Red Local pertenece a
+la Cooperativa de Telecomunicaciones de La Paz (COTEL).
+
+Refiere que COTAS Ltda.,
+no tiene el control ni la responsabilidad sobre las redes de un tercer
+operador, porque: a) Así está
+definido en la Oferta Básica de Interconexión 2005; b) COTAS Ltda. no tiene acceso físico a la red de terceros
+operadores, en este caso la Red de COTEL; y, c) En sujeción al art. 261 del Reglamento de la Ley de
+Telecomunicaciones, D.S. Nº 24132 de 27 de septiembre de 1997,
+“el cuál establece en qué
+casos se puede acceder a información relativa a los usuarios del
+servicio”.
+
+Manifiesta que en la
+Resolución ahora impugnada, indicó que la entidad demandante no presentó prueba
+alguna de haberse dirigido a COTEL solicitando la información requerida en el
+Auto de Apertura de Término Probatorio y que tampoco consta en el expediente,
+alguna nota mediante la cual COTEL le hubiera negado a COTAS Ltda. alguna
+solicitud de información requerida; y, al respecto, -la entidad demandante-
+después de citar el inc. d) del art. 4 de la Ley Nº 1632, “(modificado por la Ley 2342)” indica que la Superintendencia está facultada
+según ley para pedir información a cualquier operador a nivel nacional y no así
+COTAS Ltda.
+
+Señala que la misma Ley Nº
+1632, establece dentro del Título IX, art. 37, la inviolabilidad de las
+Telecomunicaciones. Asimismo, hace referencia al inc. c) del punto 2.14, incs.
+c) y d) del punto 2.15.2. y punto 5.1 de la Oferta Básica de Interconexión
+2005. Asimismo indica la falta de reglamentación expresa por parte del ente
+regulador de las telecomunicaciones, que regule el intercambio y envío de
+información entre los operadores sin exponer a éstos a ser sancionados por
+incumplimiento de la norma que reglamenta la confidencialidad y que hace
+imposible el acceso y consecuente remisión de pruebas requeridas por el ente
+regulador.
+
+También indica que la
+Superintendencia de Telecomunicaciones, inexplicablemente en su accionar, migró
+a su actual proceder, de un procedimiento efectivo mediante el cual requería de
+cada operador interconectado los elementos de convicción que consideraba
+necesario para fundamentar sus resoluciones.
+
+Manifiesta que la
+Resolución ahora impugnada afecta los Principios de Imparcialidad, de Verdad
+Material, del Impulso de Oficio, de Proporcionalidad, consagrados en los incs.
+f), d), n) y p) respectivamente, del art. 4 de la Ley de Procedimiento
+Administrativo, asimismo afecta el principio de presunción de inocencia y el
+derecho al trabajo y a una justa remuneración.
+
+También señala que entre
+las normas legales violentadas, se encuentra la “Constitución Política del Estado art. 7 inc.
+d)”, la “Ley Nº 2342, que modifica la Ley Nº 1632 de
+Telecomunicaciones, artículo 4 inc. d) y artículo 37”, el “Decreto Supremo 24132, Reglamento a la Ley de Telecomunicaciones,
+artículo 261”, y la
+“Ley Nº 2341 de Procedimiento
+Administrativo, artículos 16, 28, 30 y 46 y el Artículo 8 del DS Nº
+27172”.
+
+Con estos argumentos, el
+demandante solicita se declare probada la demanda, y se anule la Resolución
+impugnada, “ordenando a la
+SITTEL que previo a la emisión de una nueva Resolución solicite para mejor
+proveer a la Cooperativa de Telecomunicaciones de La Paz (COTEL), la
+documentación solicitada a COTAS LTDA., mediante Auto de Apertura de Término
+Probatorio de 19 de abril de 2007”.
+
+CONSIDERANDO
+II: Que admitida la demanda
+por decreto de fs. 266, fue corrida en traslado y citada la autoridad
+demandada, se apersona Efraín Oscar Durán Sanjinés, en representación de la
+Superintendencia General del Sistema de Regulación Sectorial (SIRESE), contesta
+la demanda contenciosa administrativa conforme cursa de fs. 269 a 276, con los
+siguientes fundamentos:
+
+Indica que el demandante
+argumenta que la resolución a la reclamación realizada, ha ocasionado
+indefensión al tomar en cuenta sólo a uno de los presuntos infractores y no así
+a COTEL Ltda., cuyas pruebas debieron ser solicitadas por el ente regulador a
+dicha Cooperativa. Al respecto, -la autoridad demandada- después de referir el
+parágrafo I del art. 54 del DS Nº 27172 y el “Artículo 15, parágrafo I, inciso a) del DS Nº
+25950”, señala que al no ser
+COTEL quién ha facturado o cobrado indebidamente por las llamadas registradas
+en la línea telefónica Nº 2864197 “enrutadas” a
+través del código multiportador “12” COTAS Ltda., en los meses de octubre,
+noviembre, diciembre de 2006 y enero de 2007, no puede ser considerado presunto
+infractor, y por lo tanto, tampoco es parte dentro del proceso de la
+reclamación administrativa; y, es de interés de la entidad ahora demandante,
+presentar todos los elementos de convicción suficientes para desvirtuar los
+cargos que le fueron formulados; y que se le brindó la oportunidad de presentar
+toda la prueba que considere pertinente, por lo que el argumento de la
+indefensión causada, es infundado.
+
+Señala que el demandante
+alega que la Superintendencia de Telecomunicaciones mediante Auto de Apertura
+de Término Probatorio, ordenó la producción de pruebas que no están bajo su
+alcance técnico, causándole un estado de indefensión, al pedir información a
+COTAS Ltda. que técnicamente no puede proporcionar por ser información referida
+a la Red Local a la que pertenece, en este caso a COTEL Ltda. Al respecto, -la
+autoridad demandada- después de hacer referencia a partes de los arts. 11, 12,
+24 y art. 23 (sin subtítulo) del DS Nº 26011 de 01 de diciembre de 2000,
+parte del art. 47 de la Ley Nº 2341 y parte del art. 17 del DS Nº 28038, la
+autoridad demandada, indica que si bien “la recurrente”
+argumentó en sus memoriales de recurso de revocatoria y de recurso jerárquico
+que las pruebas solicitadas por la Superintendencia de Telecomunicaciones, eran
+de imposible obtención, sin embargo, COTAS no presentó prueba alguna de haberse
+dirigido a COTEL solicitando la información requerida en el Auto de Apertura
+del término probatorio; y tampoco consta en el expediente administrativo, nota
+alguna mediante la cual COTEL le hubiera negado a COTAS Ltda. alguna solicitud
+de información requerida.
+
+Refiere que la entidad
+demandante, en la tramitación de la reclamación administrativa, se limitó a
+señalar que la información requerida por SITTEL, tendría que haber sido
+solicitada a COTEL y proporcionada por ésta, y que los gastos debían ser
+pagados por la “recurrente”.
+Consiguientemente los argumentos de COTAS Ltda. sobre la imposibilidad de
+obtener pruebas dentro de la tramitación de la reclamación administrativa,
+carece de sustento legal.
+
+Refiere que el demandante
+manifiesta que la Ley Nº 1632, establece la inviolabilidad de las
+telecomunicaciones, por lo que no existiendo norma que regule el intercambio y
+envío de información entre los operadores, expone a éstos a ser sancionados por
+incumplimiento de la norma que reglamenta la confidencialidad, haciendo
+imposible el acceso formal y la consecuente remisión de pruebas requeridas por
+el ente regulador. Al respecto, después de hacer referencia al art. 261 del DS
+Nº 24132 de 27 de septiembre de 1995, la autoridad demandada señala que la
+iniciación de una investigación a instancia del administrado o debido a la
+interposición de una reclamación administrativa, “permite afirmar que dicho administrado autoriza
+al ente regulador y a los operadores a obtener y otorgar toda la documentación
+pertinente relacionada a su línea telefónica” que pueda ayudar a resolver su reclamo; sin
+embargo, las mencionadas reclamaciones no habilitan a la Administración a
+realizar acciones que violenten el contenido de las comunicaciones. Concluye
+señalando que las pruebas solicitadas por la Superintendencia de
+Telecomunicaciones en el marco del procedimiento administrativo no atentan a la
+inviolabilidad de las telecomunicaciones.
+
+Indica que el demandante
+alega que la Oferta Básica de Interconexión (O.B.I.) establece que es el punto
+de interconexión el inicio y el final de las responsabilidades de los
+contratantes y que se debería requerir al otro operador, COTEL, que presente
+cualquier otra información “de su propiedad”
+que necesite la Superintendencia de Telecomunicaciones. Al respecto, la
+autoridad demandada hace referencia a la O.B.I., a partes de los arts. 9, 23 y
+24 del Reglamento de Interconexión aprobado mediante DS Nº 26011 de 01 de
+diciembre de 2000 y luego señala que COTAS Ltda., pretende interpretar a su
+conveniencia las normas y eludir sus responsabilidades apoyándose en una
+interpretación desacertada y errónea del punto 5.1 de la O.B.I.
+“que establece la forma en
+que los operadores deben resolver las reclamaciones directas efectuadas ante la
+Oficina del Consumidor (ODECO) de la correspondiente empresa”; y, que sin embargo, COTAS Ltda., dio respuesta
+a la usuaria reclamante señalando simplemente que el reclamo es considerado
+improcedente, sobre la base de sus registros, “sin que el Operador” hubiera realizado el procedimiento que él mismo
+alega, por lo que el argumento de la entidad demandante carece de
+fundamentación legal.
+
+Después de referir los
+tipos de tránsito que ofrece O.B.I., la entidad demandada señala que COTAS
+Ltda., menciona únicamente los puntos de la O.B.I. “que puede sujetar a interpretaciones caprichosas
+y erróneas”; y que sin
+embargo, de la simple lectura de la normativa citada y partes pertinentes de la
+O.B.I. aprobada mediante Resolución Administrativa Nº 2005/2123 de 05 de
+diciembre de 2005, se evidencia que COTAS LTDA., tiene la obligación de cumplir
+no sólo la O.B.I., sino también el Reglamento de Interconexión y demás normas
+regulatorias.
+
+Indica que COTAS Ltda.
+asevera que no tiene acceso físico a la red de terceros operadores, en este
+caso a la red de COTEL, y que no está especificado el marco legal
+– contractual que se hace necesario sea realizado
+con participación activa de la Superintendencia de Telecomunicaciones emitiendo
+una reglamentación. Al respecto, -la autoridad demandada- indica que el
+Reglamento de Interconexión aprobado mediante DS Nº 26011 establece en su
+capítulo IV, arts. 23 y 24, el contenido de los acuerdos de interconexión, por
+lo que el argumento de la entidad demandante carece de
+sustento.
+
+Señala que el demandante
+alega que la “Superintendencia”
+estaría contraviniendo lo establecido en el art. 5. 1 inc. a) de la O.B.I., al
+requerir a COTAS Ltda. mediante Auto de Apertura de Término Probatorio de 1 de
+diciembre de 2006, la documentación que debe solicitar a COTEL, al que
+pertenece Julio Cornejo Paye, y de donde se generaron las llamadas. Al
+respecto, la autoridad demandada indica que COTAS Ltda. no efectuó el
+procedimiento establecido en el punto 5.1. de la O.B.I. durante la reclamación
+directa del usuario, por lo que en aplicación al Reglamento de Interconexión
+aprobado mediante DS Nº 26011, COTAS Ltda., tenía la atribución de solicitar a
+los operadores interconectados, la información que sea necesaria para dilucidar
+una reclamación administrativa; y el hecho de que la Superintendencia de
+Telecomunicaciones tenga facultades de solicitar los documentos que considere
+pertinentes, no eximió a la entidad demandante de la obligación de cumplir el
+Reglamento de Interconexión; y consiguientemente, solicitar la documentación,
+tendiente a dilucidar la reclamación administrativa.
+
+Refiere que la entidad
+ahora demandante, alega que la Superintendencia de Telecomunicaciones,
+inexplicablemente cambió su accionar, de un procedimiento efectivo mediante el
+cual requería de cada operador interconectado los elementos de convicción que
+consideraba necesario para fundamentar sus resoluciones. Al respecto, la
+autoridad demandada indica que si bien los precedentes administrativos son
+fuente indirecta del Derecho, la Ley es una fuente directa; y, en este caso, de
+conformidad al art. 30 de la Ley Nº 2341, los actos administrativos fueron
+motivados con referencia a los hechos y fundamentos de derecho, ante la
+separación del criterio seguido en actuaciones precedentes. También indica que
+con relación a algunas Resoluciones mencionadas por la entidad demandante,
+SIRESE las revocó, sobre la base de falta de fundamentación y omisión de
+respuesta a los agravios alegados por los recurrentes en el recurso de
+revocatoria.
+
+Concluye señalando que las
+Resoluciones Administrativas Regulatorias Nº 2007/1310 y 2007/2128, fueron
+dictadas por la Superintendencia de Telecomunicaciones, en apego a la normativa
+legal. Argumentos en virtud de los cuales solicita sea declarada improbada la
+demanda y sea con costas.
+
+Prosiguiendo el trámite de
+la causa, se corrió en traslado a la entidad demandante para réplica, misma que
+cursa de fs. 302 a 306; y a fs. 308 trasladada a la autoridad demandada para
+dúplica. Finalmente, por decreto de fs. 306, indicó que la “entidad demandada fue notificada con el traslado
+para dúplica el 30 de julio sin que a la fecha la hubiera absuelto, AUTOS para
+sentencia”.
+
+CONSIDERANDO
+III: Que el procedimiento
+Contencioso Administrativo, constituye garantía formal que beneficia al sujeto
+administrado, librándolo del abuso de poder de los detentadores del Poder
+Público, a través del derecho de impugnación contra los actos de la
+Administración que le sean gravosos, logrando el restablecimiento de los
+derechos lesionados con la interposición precisamente del proceso contencioso
+administrativo, en el que, la autoridad jurisdiccional ejerce el control de
+legalidad, oportunidad, conveniencia o inconveniencia de los actos realizados
+en sede administrativa.
+
+En este marco legal, los
+arts. 778 a 781 del Código de Procedimiento Civil, establecen que
+“el procedimiento contencioso
+administrativo procederá en los casos en que hubiere oposición entre el interés
+público y el privado y cuando la persona que creyere lesionado o perjudicado su
+derecho privado, hubiere ocurrido previamente ante el Poder Ejecutivo
+reclamando expresamente el acto administrativo y agotando ante ese Poder todos
+los recursos de revisión, modificación o revocatoria de la resolución que le
+hubiere afectado”.
+
+En consecuencia, se tiene
+reconocida la competencia de la Tribunal Supremo de Justicia en su Sala Plena
+para la resolución de la controversia, tomando en cuenta la naturaleza del
+proceso contencioso administrativo que reviste las características de un juicio
+de puro derecho, en el que el Tribunal sólo analiza la correcta aplicación de
+la ley a los hechos expuestos por la parte demandante, correspondiendo realizar
+el control judicial sobre los actos ejercidos por la Superintendencia General
+del Sistema de Regulación Sectorial (SIRESE).
+
+CONSIDERANDO IV:
+Que así establecida la
+naturaleza jurídica del proceso contencioso administrativo, corresponde a este
+Tribunal analizar los términos de la demanda en armonía con los datos del
+proceso, para conceder o negar la tutela solicitada por el demandante,
+teniéndose presente que el trámite en la fase administrativa se agotó en todas
+sus instancias, concluyendo con la Resolución Administrativa Nº 1607 de 02 de
+enero de 2008.
+
+En el caso de autos, la
+controversia radica en determinar si efectivamente a la Cooperativa de
+Telecomunicaciones Santa Cruz COTAS Ltda., en las resoluciones de las
+instancias administrativas, se le causó indefensión, al no haber considerado la
+imposibilidad de producir la prueba ordenada, toda vez que la información
+registrada de la línea telefónica de propiedad del usuario pertenecía a COTEL;
+y que por principio de confidencialidad no podía obtener. Además, que el ente
+regulador podía requerir información directamente a COTEL.
+
+Del análisis de
+antecedentes y disposiciones legales correspondientes, si bien es cierto que el
+art. 4 de la Ley Nº 1632, vigente en las fechas en que se emitieron las
+resoluciones impugnadas, empieza indicando que la Superintendencia de
+Telecomunicaciones es un órgano del Sistema de Regulación Sectorial, creado
+mediante Ley Nº 1600 de 28 de octubre de 1994, que regula el servicio público
+de telecomunicaciones, a cuya cabeza se encuentra el Superintendente de
+Telecomunicaciones y cuyas atribuciones específicas, además de las establecidas
+en dicha ley, es la que señala en su inc. d), indicando el de requerir la
+información necesaria para el cumplimiento de sus funciones a las personas
+individuales y colectivas que provean servicios de telecomunicaciones; sin
+embargo, no es menos cierto, que el parágrafo I del art. 1283 del Código Civil
+indica que quién pretende en juicio un derecho, debe probar el hecho o hechos
+que fundamentan su pretensión; que en el caso de autos, la Cooperativa de
+Telecomunicaciones Santa Cruz COTAS Ltda., no ha demostrado que existiría
+probable responsabilidad en el otro operador con el que tiene interconexión, la
+Cooperativa de Telecomunicaciones de La Paz (COTEL), toda vez que el usuario
+Julio Cornejo Paye (y conforme lo afirma la misma entidad demandante), presentó
+reclamación en la oficina de ODECO de COTAS-La Paz, por supuestos problemas de
+facturación del servicio de larga distancia nacional de la línea telefónica Nº
+2864197, registradas en los meses de octubre, noviembre, diciembre de 2006 y
+enero de 2007, habiendo deslindado su responsabilidad, con el argumento de que
+el órgano regulador en su rol de investigador y buscador de la VERDAD MATERIAL,
+debió tomar en cuenta las características técnicas del escenario, ya que al
+estar implícita una interconexión, da lugar a la existencia de un tercer actor,
+en este caso, COTEL, que tiene las mismas posibilidades de presunto infractor,
+cuyos descargos y pronunciamientos son fundamentales para alcanzar la verdad
+material, que bajo ningún concepto puede ser “obviada”.
+
+Al respecto, la aplicación
+de los principios de verdad material y de impulso de oficio en el procedimiento
+administrativo, hacen que sobre los órganos que intervienen en este
+procedimiento, se consideren las diligencias tendientes a la averiguación de
+los hechos que fundamentan su decisión, sin embargo, varía la situación en el
+caso del procedimiento en el que se dilucidan derechos pretendidos por
+particulares, porque existiendo la obligación de desvirtuar el reclamo del
+usuario, prima la posición neutral de la administración, toda vez que el mismo
+art. 4 de la Ley Nº 2341, Ley de Procedimiento Administrativo, empieza
+señalando que la “actividad
+administrativa se regirá por los siguientes principios:” para luego señalar en el inc. f), el Principio
+de imparcialidad: indicando que las autoridades administrativas actuarán en
+defensa del interés general, evitando todo género de discriminación o
+diferencia entre los administrados. Y más aún, considerando que la carga de la
+prueba recae en el operador, quién tiene a su cargo la actividad probatoria que
+le ha sido delegada por mandato del parágrafo II del art. 63 del DS Nº 27172 de
+15 de septiembre de 2003, lo que implica la responsabilidad de aportar en el
+procedimiento de reclamación, los elementos probatorios tendientes a desvirtuar
+su responsabilidad, respecto a la presunta comisión de la infracción por la
+cual se le formularon cargos; que además, no conlleva desigualdad entre las
+partes, por cuanto la carga de la prueba está dirigida a quién tiene mejor
+posición de asumirla y soportarla, en el caso, COTAS Ltda., y no así el usuario
+reclamante.
+
+Además, el parágrafo V del art. 47 de la Ley
+Nº 2341, establece: “Los gastos de aportaciones y
+producción de las pruebas correrán por cuenta de los interesados que las
+soliciten”; consiguientemente, al amparo del Principio
+de Imparcialidad, quién debería cumplir las obligaciones citadas en la
+mencionada disposición legal última, correspondía al operador interesado y
+presentar prueba a su favor y no a la Superintendencia de Telecomunicaciones,
+que en el caso de autos, el deber del ente regulador, tratándose del reclamo de
+un usuario, más que buscar de oficio una verdad que le interesa al operador y
+cuya carga de la prueba le corresponde por mandato legal, corresponde que el
+actuar de la entidad reguladora, sea en sujeción al inc. f) del art. 4 de la
+Ley Nº 2341, que le atribuye obrar bajo el Principio de Imparcialidad, por lo
+tanto, impedido de asumir la carga de la prueba que corresponde al operador,
+presunto infractor.
+
+La Administración Pública
+debe asumir una rigurosa actitud neutral, consecuentemente, debe observar
+necesariamente una actitud de imparcialidad que debe guardar compatibilidad con
+los derechos sometidos a su decisión; pero en la medida que garantice el
+respeto de la igualdad de las partes en el procedimiento.
+
+Por otra parte, de conformidad a lo señalado
+en la parte pertinente del inc. a) del punto 5.1 de la Oferta Básica de
+Interconexión (O.B.I.) de COTAS Ltda., que indica en sentido de que las
+reclamaciones que lleguen a ésta entidad (ahora demandante) y tengan indicios
+de causales atribuibles a la red del Operador Solicitante, serán derivadas a
+dicho Operador, brindándose al reclamante la dirección correspondiente; sin
+embargo, de antecedentes se evidencia que la entidad demandante, no cumplió con
+esta disposición, toda vez que conforme se evidencia de fs. 4 del anexo, en la
+respuesta que dio ODECO, se limitó a señalar “… SE
+SUGIERE SOLICITAR A SU OPERADOR DE TELEFONIA LOCAL LA HABILITACIÓN DEL SERVICIO
+CONTROLADO DE LLAMADAS A CELULARES Y DE LARGA DISTANCIA NACIONAL E
+INTERNACIONAL; EL CUAL LE PERMITE ADMINISTRAR SUS LLAMADAS DE ACUERDO A SU
+NECESIDAD POR LO TANTO, EL RECLAMO ES CONSIDERADO IMPROCEDENTE”, cuando en realidad, su obligación era derivar el reclamo a
+COTEL, para el supuesto caso que en este operador, existiera anormalidad en la
+prestación del servicio.
+
+No habiendo COTAS Ltda.
+efectuado el procedimiento establecido en el punto 5.1. de la O.B.I. durante la
+reclamación directa efectuada por el usuario, incumplió con el procedimiento.
+Por otra parte, podía solicitar a los operadores interconectados la información
+que sea necesaria para dilucidar una reclamación administrativa, y al no
+haberlo hecho, vulneró la carga probatoria a la que estuvo
+reatado.
+
+Asimismo, si bien es cierto que la entidad
+demandante no tiene autoridad sobre COTEL para requerir información, sin
+embargo, no es menos cierto, que pudo acudir oportunamente a la referida
+entidad para solicitar la información que debió presentar ante la
+Superintendencia de Telecomunicaciones, aún sea que ésta entidad no le haya
+dado respuesta, o que su respuesta sea negativa, pero a los fines de cumplir su
+obligación legal, toda vez que la entidad ahora demandante, participó en el
+servicio prestado a Julio Cornejo Paye.
+
+Si bien es evidente que el art. 63. II del
+indicado Reglamento (Reglamento de la Ley de Procedimiento Administrativo para
+el SIRESE, aprobado con DS Nº 27172 de 15 de septiembre de 2003), prevé que en
+las reclamaciones administrativas, la carga de la prueba corresponde al
+operador, dicha norma debe ser entendida dentro del marco de la Ley Nº 2341
+(LPA). Así se tiene que el art. 59 del citado Reglamento, prevé la posibilidad
+de que el usuario del servicio presente un reclamo administrativo. Al respecto,
+se entiende que el reclamo del usuario, debe enmarcarse en los casos previstos
+por el art. 15 (infracciones contra derechos del usuario) del Reglamento de
+Sanciones y Procedimiento Especiales por Infracciones al Marco Jurídico
+Regulatorio del Sector de Telecomunicaciones, aprobado con DS Nº 25950 de 20 de
+octubre de 2000. Y por otra parte, el deber del operador de aportar la prueba
+que desvirtúe la probable infracción reclamada por el usuario, de conformidad
+al parágrafo II del art. 63 del DS Nº 27172.
+
+En el caso de autos, se evidencia que
+COTAS Ltda., en la tramitación de la reclamación administrativa, no presentó
+prueba alguna que demostrara haberse dirigido a COTEL para solicitar la
+información requerida en el Auto de Apertura de 19 de abril de 2007 (fs. 83 del
+anexo), tampoco consta que COTEL hubiera negado tal información, de lo que se
+infiere que existió descuido en su tramitación.
+
+Así en la Resolución demandada, este Tribunal
+no encuentra vulneración de los derechos de la entidad demandante, habiendo
+asimismo actuado la autoridad decisoria SITTEL de manera correcta, sin
+sustituir el deber probatorio de la parte ahora demandante, a la que se le dio
+la oportunidad de desvirtuar la reclamación planteada por el
+usuario.
+
+Por lo expuesto, se advierte que la autoridad
+demandada actuó dentro del marco normativo.
+
+POR
+TANTO: La Sala Plena del
+Tribunal Supremo de Justicia del Estado Plurinacional de Bolivia, en el
+ejercicio de la atribución conferida en el art. 10. I de la Ley Nº 212 y el
+art. 781 del Código de Procedimiento Civil, falla en única instancia declarando
+IMPROBADA la demanda contencioso administrativa de fojas
+253 a 263 interpuesta por la Cooperativa de Telecomunicaciones Santa Cruz COTAS
+Ltda., impugnando la Resolución Administrativa Nº 1607 de 2 de enero de 2008,
+misma que consiguientemente se mantiene firme y
+subsistente.
+
+Se adjunta voto aclaratorio
+de la Magistrada Rita Susana Nava Durán.
+
+No suscriben los
+Magistrados Fidel Marcos Tordoya Rivas quien se constituyó en primer relator,
+asimismo los Magistrados Antonio Guido Campero Segovia, Norka Natalia Mercado
+Guzmán y por emitir votos disidentes.
+
+Procédase a la devolución de los antecedentes
+administrativos remitidos a este Tribunal por la autoridad
+demandada.
+
+Regístrese, notifíquese y archívese.
+
+Fdo. Jorge Isaac von Borries Méndez
+
+PRESIDENTE
+
+Fdo. Rómulo Calle Mamani
+
+DECANO
+
+Fdo. Pastor Segundo Mamani Villca
+
+MAGISTRADO
+
+Fdo. Gonzalo Miguel Hurtado Zamorano
+
+MAGISTRADO
+
+Fdo. Rita Susana Nava Durán
+
+MAGISTRADA
+
+Fdo. Maritza Suntura Juaniquina
+
+MAGISTRADA
+
+Fdo. Sandra Magaly Mendivil
+Bejarano
+
+Secretaria de Sala
+
+Sala Plena
